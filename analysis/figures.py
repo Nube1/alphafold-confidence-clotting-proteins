@@ -1,4 +1,4 @@
-"""Figures 1-3. Run after analyse.py, study.py and extended.py. Needs matplotlib."""
+"""Figures 1-4. Run after analyse.py, study.py, extended.py and model_selection.py. Needs matplotlib."""
 import csv,numpy as np,matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt

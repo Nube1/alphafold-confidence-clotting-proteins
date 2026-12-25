@@ -1,5 +1,6 @@
 """Bayesian model comparison for P versus B sites (Section 2.7 of the manuscript).
-Run after extended.py (reads sites.csv). Writes model_selection.csv and prequential.csv.
+Run after extended.py (reads sites.csv). Writes model_selection.csv, model_weights.csv,
+prequential.csv and prior_sensitivity.csv.
 
 Four logistic models of the label (P = 1, B = 0) at annotated positions:
   null      intercept only
@@ -22,25 +23,42 @@ def design(rows):
     y = np.array([r['category'] == 'P' for r in rows], float)
     return x, y
 
+def logpost(b, X, y, lam):
+    """Log posterior up to a constant: Bernoulli log likelihood plus Gaussian log prior."""
+    eta = X @ b
+    return (y * eta - np.logaddexp(0, eta)).sum() - 0.5 * (lam * b * b).sum()
+
 def fit(X, y, lam, b=None):
-    """Penalised logistic regression by Newton's method (posterior mode under Gaussian priors)."""
+    """Penalised logistic regression (posterior mode under Gaussian priors) by Newton's method
+    with step halving. The log posterior is strictly concave, so halving the step until the
+    log posterior rises always reaches the mode. A plain Newton step can overshoot when the
+    sites seen so far are nearly all of one label, which happens early in a random ordering.
+    Stops when the largest gradient component is below 1e-8 and raises if that is not reached."""
     b = np.zeros(X.shape[1]) if b is None else b.copy()
-    for _ in range(50):
+    f = logpost(b, X, y, lam)
+    for _ in range(200):
         p = 1 / (1 + np.exp(-np.clip(X @ b, -35, 35)))
         g = X.T @ (y - p) - lam * b
+        if np.abs(g).max() < 1e-8: return b
         H = (X * (p * (1 - p))[:, None]).T @ X + np.diag(lam)
-        step = np.linalg.solve(H, g); b += step
-        if np.abs(step).max() < 1e-8: break
-    return b
+        step = np.linalg.solve(H, g); t = 1.0
+        while True:                         # halve until the log posterior rises (1e-10 allows for rounding)
+            nb = b + t * step; nf = logpost(nb, X, y, lam)
+            if nf >= f + 1e-4 * t * (g @ step) - 1e-10: break
+            t /= 2
+            if t < 1e-12: raise RuntimeError('posterior mode not reached')
+        b, f = nb, nf
+    raise RuntimeError('posterior mode not reached')
 
 def logpred(b, x, y):
     p = 1 / (1 + np.exp(-np.clip(x @ b, -35, 35))); p = np.clip(p, 1e-12, 1 - 1e-12)
     return y * np.log(p) + (1 - y) * np.log(1 - p)
 
-def loo(X, y, cols):
+def loo(X, y, cols, lam=None):
+    lam = LAM if lam is None else lam
     out = np.empty(len(y)); m = np.ones(len(y), bool); b = None
     for i in range(len(y)):
-        m[i] = False; b = fit(X[m][:, cols], y[m], LAM[cols], b); m[i] = True
+        m[i] = False; b = fit(X[m][:, cols], y[m], lam[cols], b); m[i] = True
         out[i] = logpred(b, X[i, cols], y[i])
     return out
 
@@ -77,6 +95,18 @@ if __name__ == '__main__':
                          *np.quantile(boot, [.025, .975]), wb, *np.quantile(pw, [.5, .025, .975])])
         e = np.array([L[k].sum() for k in MODELS]); w = np.exp(e - e.max()); loow.append([prot, *(w / w.sum()), *e])
         print(prot, n, {k: round(L[k].sum(), 2) for k in L})
-    for f, rows in (('model_selection', summ), ('prequential', curves), ('model_weights', loow)):
+    # Sensitivity of the leave-one-out comparisons to the prior precision on the slopes
+    # (Section 2.7). Uses its own generator so that the results above do not depend on it.
+    rng2 = np.random.default_rng(SEED + 5)
+    prior = [['protein', 'slope_precision', 'comparison', 'per_site_kl_gap', 'low', 'high', 'change_from_precision_1']]
+    for prot in ('FVIII', 'FIX', 'VWF'):
+        X, y = design([r for r in sites if r['protein'] == prot]); n = len(y); base = {}
+        for prec in (1.0, 0.5, 2.0):
+            lam = np.array([LAM[0], prec, prec]); L = {k: loo(X, y, c, lam) for k, c in MODELS.items()}
+            for a, b in (('null', 'region'), ('null', 'pLDDT'), ('region', 'both'), ('pLDDT', 'both')):
+                d = L[b] - L[a]; base.setdefault((a, b), d.mean())
+                prior.append([prot, prec, f'{b} vs {a}', d.mean(), *np.quantile(rng2.choice(d, (NB, n)).mean(1), [.025, .975]),
+                              d.mean() - base[a, b]])
+    for f, rows in (('model_selection', summ), ('prequential', curves), ('model_weights', loow), ('prior_sensitivity', prior)):
         with open(f + '.csv', 'w', newline='') as h:
             csv.writer(h).writerows([[f'{v:.6g}' if isinstance(v, (float, np.floating)) else v for v in r] for r in rows])
