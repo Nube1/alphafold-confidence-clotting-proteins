@@ -115,7 +115,7 @@ for n,d in DATA.items():
             else: sr.append([n,nm,'inside' if s else 'outside',len(a),len(b),x[a].mean() if len(a) else '',x[b].mean() if len(b) else '','','',''])
 save('decomposition',[[fmt(v) for v in r] for r in out]); save('strata_ranges',[[fmt(v) for v in r] for r in sr])
 # --- label rules -------------------------------------------------------------------------------
-out=[['protein','rule','P','B','gap','block_low','block_high','percent_composition_primary']]
+out=[['protein','rule','P','B','gap','block_low','block_high','percent_composition_primary','valid']]
 for n,d in DATA.items():
     x=d['x']
     for nm,L,kw in (('Main rule',d['L'],{}),('Uncertain labels ignored',d['L'],dict(keepU=True)),('Definite labels only',labels(d,strict=True),{}),('All sources',labels(d,clinvar=False),{}),('Start codon excluded',{j:t for j,t in d['L'].items() if j>0},{})):
@@ -124,7 +124,7 @@ for n,d in DATA.items():
         for _ in range(NB): # circular 30-residue blocks of (score, label)
             j=((rng.integers(len(x),size=((len(x)+29)//30,1))+np.arange(30)).ravel()[:len(x)])%len(x)
             if p[j].any() and b[j].any(): z.append(x[j][p[j]].mean()-x[j][b[j]].mean())
-        out.append([n,nm,len(P),len(B),t,*q(z),100*c/t])
+        out.append([n,nm,len(P),len(B),t,*q(z),100*c/t,len(z)])
 save('label_sensitivity',[[fmt(v) for v in r] for r in out])
 # --- how well the score separates the two site groups ------------------------------------------
 out=[['protein','set','P','B','auc','low','high']]

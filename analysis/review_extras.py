@@ -1,5 +1,6 @@
 """Checks added in response to review. Run after extended.py. Writes review_status.csv,
-uncertainty_extra.csv, fviii_domains_sites.csv and prints the outlier and site details quoted in the text."""
+uncertainty_extra.csv, fviii_domains_sites.csv, outlier_segments.csv and vwf_fragments.csv, and prints
+the outlier and site details quoted in the text."""
 import csv, json, collections, numpy as np
 exec(open('extended.py').read().split('# --- composition / within-stratum')[0])   # helpers and DATA
 rng = np.random.default_rng(SEED + 3)
@@ -34,19 +35,19 @@ def decomp(x, g, P, B):
     return tot, comp
 def blocks(n, L=30):
     return ((rng.integers(n, size=((n + L - 1)//L, 1)) + np.arange(L)).ravel()[:n]) % n
-rs_rows = [['protein', 'minimum_stars', 'P', 'B', 'gap', 'block_low', 'block_high', 'percent_composition_primary', 'percent_composition_domain']]
+rs_rows = [['protein', 'minimum_stars', 'P', 'B', 'gap', 'block_low', 'block_high', 'percent_composition_primary', 'percent_composition_domain', 'valid']]
 for n, d in DATA.items():
     for ms in (0, 1, 2):
         L, seen = labels(d, ms)
         if ms == 0: print(n, 'review statuses', dict(seen))
         P = np.array(sorted(j for j, t in L.items() if t == {'P'}), int); B = np.array(sorted(j for j, t in L.items() if t == {'B'}), int)
-        if len(P) < 3 or len(B) < 3: rs_rows.append([n, ms, len(P), len(B), '', '', '', '', '']); continue
+        if len(P) < 3 or len(B) < 3: rs_rows.append([n, ms, len(P), len(B), '', '', '', '', '', '']); continue
         x = d['x']; p = np.zeros(len(x), bool); b = p.copy(); p[P] = 1; b[B] = 1; z = []
         for _ in range(NB):
             j = blocks(len(x))
             if p[j].any() and b[j].any(): z.append(x[j][p[j]].mean() - x[j][b[j]].mean())
         t1, c1 = decomp(x, d['prim'], P, B); t2, c2 = decomp(x, d['dom'], P, B)
-        rs_rows.append([n, ms, len(P), len(B), t1, *np.quantile(z, [.025, .975]), 100*c1/t1, 100*c2/t2])
+        rs_rows.append([n, ms, len(P), len(B), t1, *np.quantile(z, [.025, .975]), 100*c1/t1, 100*c2/t2, len(z)])
 save('review_status', [[fmt(v) for v in r] for r in rs_rows])
 # archive-wide G with block ranges; Spearman with block ranges
 un = [['quantity', 'protein', 'estimate', 'low', 'high', 'valid']]
@@ -75,14 +76,29 @@ print('FVIII B outside B domain', [(j+1, d['lab'][j], round(d['x'][j], 1)) for j
 print('B-domain pLDDT range', d['x'][d['lab'] == 'B'].min(), d['x'][d['lab'] == 'B'].max(), d['x'][d['lab'] == 'B'].std())
 for n in DATA: print(n, 'mean sd', DATA[n]['x'].mean(), DATA[n]['x'].std())
 
-# appended by review: VWF fragment agreement by band (Supplementary Table S8)
-import csv
-rows=[['band','positions','fragments_1','fragments_2','fragments_3','mean_spread','max_spread']]
-conf=[r for r in csv.DictReader(open('confidence.csv')) if r['protein']=='VWF']
-for lo in range(0,2813,400):
-    g=[r for r in conf if lo<int(r['position'])<=lo+400]
-    if not g: continue
-    sp=[float(r['max'])-float(r['min']) for r in g]; k=[int(r['models']) for r in g]
-    rows.append([f'{lo+1}-{min(lo+400,2813)}',len(g),k.count(1),k.count(2),k.count(3),round(sum(sp)/len(sp),2),round(max(sp),2)])
-with open('vwf_fragments.csv','w',newline='') as h: csv.writer(h).writerows(rows)
+# FVIII heavy-chain residues more than 10 A from 2R7E after a chain A fit, as runs of consecutive
+# residues (Supplementary Table S10). Reads outliers.csv, which extended.py writes.
+seg = []
+for r in csv.DictReader(open('outliers.csv')):
+    if float(r['distance']) <= 10: continue
+    if seg and int(r['position']) == int(seg[-1][-1]['position']) + 1: seg[-1].append(r)
+    else: seg.append([r])
+rows = [['start', 'end', 'n', 'region', 'min_pLDDT', 'max_pLDDT', 'median_distance', 'max_distance']]
+for g in seg:
+    p = [float(r['pLDDT']) for r in g]; e = [float(r['distance']) for r in g]
+    rows.append([g[0]['position'], g[-1]['position'], len(g), g[0]['region'], round(min(p), 2), round(max(p), 2),
+                 round(float(np.median(e)), 2), round(max(e), 2)])
+save('outlier_segments', rows)
+print('outlier segments', len(seg), 'residues', sum(len(g) for g in seg))
+
+# VWF fragment agreement by band (Supplementary Table S8). A position is covered by one to seven
+# of the nine overlapping fragment models.
+conf = [r for r in csv.DictReader(open('confidence.csv')) if r['protein'] == 'VWF']
+most = max(int(r['models']) for r in conf)
+rows = [['band', 'positions'] + [f'fragments_{k}' for k in range(1, most + 1)] + ['mean_spread', 'max_spread']]
+for lo in range(0, len(conf), 400):
+    g = [r for r in conf if lo < int(r['position']) <= lo + 400]
+    sp = [float(r['max']) - float(r['min']) for r in g]; k = [int(r['models']) for r in g]
+    rows.append([f'{lo+1}-{min(lo+400, len(conf))}', len(g)] + [k.count(j) for j in range(1, most + 1)] + [round(sum(sp)/len(sp), 2), round(max(sp), 2)])
+save('vwf_fragments', rows)
 print(open('vwf_fragments.csv').read())
