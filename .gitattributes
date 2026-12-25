@@ -1,0 +1,7 @@
+# Keep data and result files byte for byte on every platform.
+*.csv -text
+*.pdb -text
+*.json -text
+*.var -text
+*.fasta -text
+*.png binary
