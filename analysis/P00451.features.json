@@ -1,0 +1,425 @@
+{
+ "accession": "P00451",
+ "entryAudit": {
+  "firstPublicDate": "1986-07-21",
+  "lastAnnotationUpdateDate": "2026-11-04",
+  "lastSequenceUpdateDate": "1986-07-21",
+  "entryVersion": 285,
+  "sequenceVersion": 1
+ },
+ "sequence": "MQIELSTCFFLCLLRFCFSATRRYYLGAVELSWDYMQSDLGELPVDARFPPRVPKSFPFNTSVVYKKTLFVEFTDHLFNIAKPRPPWMGLLGPTIQAEVYDTVVITLKNMASHPVSLHAVGVSYWKASEGAEYDDQTSQREKEDDKVFPGGSHTYVWQVLKENGPMASDPLCLTYSYLSHVDLVKDLNSGLIGALLVCREGSLAKEKTQTLHKFILLFAVFDEGKSWHSETKNSLMQDRDAASARAWPKMHTVNGYVNRSLPGLIGCHRKSVYWHVIGMGTTPEVHSIFLEGHTFLVRNHRQASLEISPITFLTAQTLLMDLGQFLLFCHISSHQHDGMEAYVKVDSCPEEPQLRMKNNEEAEDYDDDLTDSEMDVVRFDDDNSPSFIQIRSVAKKHPKTWVHYIAAEEEDWDYAPLVLAPDDRSYKSQYLNNGPQRIGRKYKKVRFMAYTDETFKTREAIQHESGILGPLLYGEVGDTLLIIFKNQASRPYNIYPHGITDVRPLYSRRLPKGVKHLKDFPILPGEIFKYKWTVTVEDGPTKSDPRCLTRYYSSFVNMERDLASGLIGPLLICYKESVDQRGNQIMSDKRNVILFSVFDENRSWYLTENIQRFLPNPAGVQLEDPEFQASNIMHSINGYVFDSLQLSVCLHEVAYWYILSIGAQTDFLSVFFSGYTFKHKMVYEDTLTLFPFSGETVFMSMENPGLWILGCHNSDFRNRGMTALLKVSSCDKNTGDYYEDSYEDISAYLLSKNNAIEPRSFSQNSRHPSTRQKQFNATTIPENDIEKTDPWFAHRTPMPKIQNVSSSDLLMLLRQSPTPHGLSLSDLQEAKYETFSDDPSPGAIDSNNSLSEMTHFRPQLHHSGDMVFTPESGLQLRLNEKLGTTAATELKKLDFKVSSTSNNLISTIPSDNLAAGTDNTSSLGPPSMPVHYDSQLDTTLFGKKSSPLTESGGPLSLSEENNDSKLLESGLMNSQESSWGKNVSSTESGRLFKGKRAHGPALLTKDNALFKVSISLLKTNKTSNNSATNRKTHIDGPSLLIENSPSVWQNILESDTEFKKVTPLIHDRMLMDKNATALRLNHMSNKTTSSKNMEMVQQKKEGPIPPDAQNPDMSFFKMLFLPESARWIQRTHGKNSLNSGQGPSPKQLVSLGPEKSVEGQNFLSEKNKVVVGKGEFTKDVGLKEMVFPSSRNLFLTNLDNLHENNTHNQEKKIQEEIEKKETLIQENVVLPQIHTVTGTKNFMKNLFLLSTRQNVEGSYDGAYAPVLQDFRSLNDSTNRTKKHTAHFSKKGEEENLEGLGNQTKQIVEKYACTTRISPNTSQQNFVTQRSKRALKQFRLPLEETELEKRIIVDDTSTQWSKNMKHLTPSTLTQIDYNEKEKGAITQSPLSDCLTRSHSIPQANRSPLPIAKVSSFPSIRPIYLTRVLFQDNSSHLPAASYRKKDSGVQESSHFLQGAKKNNLSLAILTLEMTGDQREVGSLGTSATNSVTYKKVENTVLPKPDLPKTSGKVELLPKVHIYQKDLFPTETSNGSPGHLDLVEGSLLQGTEGAIKWNEANRPGKVPFLRVATESSAKTPSKLLDPLAWDNHYGTQIPKEEWKSQEKSPEKTAFKKKDTILSLNACESNHAIAAINEGQNKPEIEVTWAKQGRTERLCSQNPPVLKRHQREITRTTLQSDQEEIDYDDTISVEMKKEDFDIYDEDENQSPRSFQKKTRHYFIAAVERLWDYGMSSSPHVLRNRAQSGSVPQFKKVVFQEFTDGSFTQPLYRGELNEHLGLLGPYIRAEVEDNIMVTFRNQASRPYSFYSSLISYEEDQRQGAEPRKNFVKPNETKTYFWKVQHHMAPTKDEFDCKAWAYFSDVDLEKDVHSGLIGPLLVCHTNTLNPAHGRQVTVQEFALFFTIFDETKSWYFTENMERNCRAPCNIQMEDPTFKENYRFHAINGYIMDTLPGLVMAQDQRIRWYLLSMGSNENIHSIHFSGHVFTVRKKEEYKMALYNLYPGVFETVEMLPSKAGIWRVECLIGEHLHAGMSTLFLVYSNKCQTPLGMASGHIRDFQITASGQYGQWAPKLARLHYSGSINAWSTKEPFSWIKVDLLAPMIIHGIKTQGARQKFSSLYISQFIIMYSLDGKKWQTYRGNSTGTLMVFFGNVDSSGIKHNIFNPPIIARYIRLHPTHYSIRSTLRMELMGCDLNSCSMPLGMESKAISDAQITASSYFTNMFATWSPSKARLHLQGRSNAWRPQVNNPKEWLQVDFQKTMKVTGVTTQGVKSLLTSMYVKEFLISSSQDGHQWTLFFQNGKVKVFQGNQDSFTPVVNSLDPPLLTRYLRIHPQSWVHQIALRMEVLGCEAQDLY",
+ "features": [
+  {
+   "type": "Signal",
+   "location": {
+    "start": {
+     "value": 1,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 19,
+     "modifier": "EXACT"
+    }
+   },
+   "description": ""
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 20,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2351,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Coagulation factor VIII",
+   "featureId": "PRO_0000002967"
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 20,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1332,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Factor VIIIa heavy chain, 200 kDa isoform",
+   "featureId": "PRO_0000002968"
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 20,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 759,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Factor VIIIa heavy chain, 92 kDa isoform",
+   "featureId": "PRO_0000002969"
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 760,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1332,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Factor VIII B chain",
+   "featureId": "PRO_0000002970"
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 1668,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2351,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Factor VIIIa light chain",
+   "featureId": "PRO_0000002971"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 20,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 348,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "F5/8 type A 1"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 20,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 198,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Plastocyanin-like 1"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 206,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 348,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Plastocyanin-like 2"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 399,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 730,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "F5/8 type A 2"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 399,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 573,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Plastocyanin-like 3"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 583,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 730,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Plastocyanin-like 4"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 1713,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2040,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "F5/8 type A 3"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 1713,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1877,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Plastocyanin-like 5"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 1887,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2040,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Plastocyanin-like 6"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 2040,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2188,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "F5/8 type C 1",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00081"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 2193,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2345,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "F5/8 type C 2",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00081"
+    }
+   ]
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 760,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1667,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "B"
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 906,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 928,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Disordered",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 941,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 961,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Disordered",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Site",
+   "location": {
+    "start": {
+     "value": 391,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 392,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Cleavage; by thrombin"
+  },
+  {
+   "type": "Site",
+   "location": {
+    "start": {
+     "value": 759,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 760,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Cleavage; by thrombin"
+  },
+  {
+   "type": "Site",
+   "location": {
+    "start": {
+     "value": 1332,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1333,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Cleavage (activation)"
+  },
+  {
+   "type": "Site",
+   "location": {
+    "start": {
+     "value": 1667,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1668,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Cleavage (activation)"
+  },
+  {
+   "type": "Site",
+   "location": {
+    "start": {
+     "value": 1708,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1709,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Cleavage; by thrombin"
+  }
+ ],
+ "pdb": [
+  "12JP",
+  "12JV",
+  "1CFG",
+  "1D7P",
+  "1FAC",
+  "1IQD",
+  "2R7E",
+  "3CDZ",
+  "3HNB",
+  "3HNY",
+  "3HOB",
+  "3J2Q",
+  "3J2S",
+  "4BDV",
+  "4KI5",
+  "4PT6",
+  "4XZU",
+  "5K8D",
+  "6MF0",
+  "6MF2",
+  "7K66",
+  "7KBT",
+  "7KWO",
+  "8G6I",
+  "8TY1",
+  "9D5D",
+  "9JBV"
+ ]
+}

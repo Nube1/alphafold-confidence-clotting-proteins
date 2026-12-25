@@ -1,0 +1,457 @@
+{
+ "accession": "P04275",
+ "entryAudit": {
+  "firstPublicDate": "1987-03-20",
+  "lastAnnotationUpdateDate": "2026-11-04",
+  "lastSequenceUpdateDate": "2011-01-11",
+  "entryVersion": 281,
+  "sequenceVersion": 4
+ },
+ "sequence": "MIPARFAGVLLALALILPGTLCAEGTRGRSSTARCSLFGSDFVNTFDGSMYSFAGYCSYLLAGGCQKRSFSIIGDFQNGKRVSLSVYLGEFFDIHLFVNGTVTQGDQRVSMPYASKGLYLETEAGYYKLSGEAYGFVARIDGSGNFQVLLSDRYFNKTCGLCGNFNIFAEDDFMTQEGTLTSDPYDFANSWALSSGEQWCERASPPSSSCNISSGEMQKGLWEQCQLLKSTSVFARCHPLVDPEPFVALCEKTLCECAGGLECACPALLEYARTCAQEGMVLYGWTDHSACSPVCPAGMEYRQCVSPCARTCQSLHINEMCQERCVDGCSCPEGQLLDEGLCVESTECPCVHSGKRYPPGTSLSRDCNTCICRNSQWICSNEECPGECLVTGQSHFKSFDNRYFTFSGICQYLLARDCQDHSFSIVIETVQCADDRDAVCTRSVTVRLPGLHNSLVKLKHGAGVAMDGQDVQLPLLKGDLRIQHTVTASVRLSYGEDLQMDWDGRGRLLVKLSPVYAGKTCGLCGNYNGNQGDDFLTPSGLAEPRVEDFGNAWKLHGDCQDLQKQHSDPCALNPRMTRFSEEACAVLTSPTFEACHRAVSPLPYLRNCRYDVCSCSDGRECLCGALASYAAACAGRGVRVAWREPGRCELNCPKGQVYLQCGTPCNLTCRSLSYPDEECNEACLEGCFCPPGLYMDERGDCVPKAQCPCYYDGEIFQPEDIFSDHHTMCYCEDGFMHCTMSGVPGSLLPDAVLSSPLSHRSKRSLSCRPPMVKLVCPADNLRAEGLECTKTCQNYDLECMSMGCVSGCLCPPGMVRHENRCVALERCPCFHQGKEYAPGETVKIGCNTCVCQDRKWNCTDHVCDATCSTIGMAHYLTFDGLKYLFPGECQYVLVQDYCGSNPGTFRILVGNKGCSHPSVKCKKRVTILVEGGEIELFDGEVNVKRPMKDETHFEVVESGRYIILLLGKALSVVWDRHLSISVVLKQTYQEKVCGLCGNFDGIQNNDLTSSNLQVEEDPVDFGNSWKVSSQCADTRKVPLDSSPATCHNNIMKQTMVDSSCRILTSDVFQDCNKLVDPEPYLDVCIYDTCSCESIGDCACFCDTIAAYAHVCAQHGKVVTWRTATLCPQSCEERNLRENGYECEWRYNSCAPACQVTCQHPEPLACPVQCVEGCHAHCPPGKILDELLQTCVDPEDCPVCEVAGRRFASGKKVTLNPSDPEHCQICHCDVVNLTCEACQEPGGLVVPPTDAPVSPTTLYVEDISEPPLHDFYCSRLLDLVFLLDGSSRLSEAEFEVLKAFVVDMMERLRISQKWVRVAVVEYHDGSHAYIGLKDRKRPSELRRIASQVKYAGSQVASTSEVLKYTLFQIFSKIDRPEASRITLLLMASQEPQRMSRNFVRYVQGLKKKKVIVIPVGIGPHANLKQIRLIEKQAPENKAFVLSSVDELEQQRDEIVSYLCDLAPEAPPPTLPPDMAQVTVGPGLLGVSTLGPKRNSMVLDVAFVLEGSDKIGEADFNRSKEFMEEVIQRMDVGQDSIHVTVLQYSYMVTVEYPFSEAQSKGDILQRVREIRYQGGNRTNTGLALRYLSDHSFLVSQGDREQAPNLVYMVTGNPASDEIKRLPGDIQVVPIGVGPNANVQELERIGWPNAPILIQDFETLPREAPDLVLQRCCSGEGLQIPTLSPAPDCSQPLDVILLLDGSSSFPASYFDEMKSFAKAFISKANIGPRLTQVSVLQYGSITTIDVPWNVVPEKAHLLSLVDVMQREGGPSQIGDALGFAVRYLTSEMHGARPGASKAVVILVTDVSVDSVDAAADAARSNRVTVFPIGIGDRYDAAQLRILAGPAGDSNVVKLQRIEDLPTMVTLGNSFLHKLCSGFVRICMDEDGNEKRPGDVWTLPDQCHTVTCQPDGQTLLKSHRVNCDRGLRPSCPNSQSPVKVEETCGCRWTCPCVCTGSSTRHIVTFDGQNFKLTGSCSYVLFQNKEQDLEVILHNGACSPGARQGCMKSIEVKHSALSVELHSDMEVTVNGRLVSVPYVGGNMEVNVYGAIMHEVRFNHLGHIFTFTPQNNEFQLQLSPKTFASKTYGLCGICDENGANDFMLRDGTVTTDWKTLVQEWTVQRPGQTCQPILEEQCLVPDSSHCQVLLLPLFAECHKVLAPATFYAICQQDSCHQEQVCEVIASYAHLCRTNGVCVDWRTPDFCAMSCPPSLVYNHCEHGCPRHCDGNVSSCGDHPSEGCFCPPDKVMLEGSCVPEEACTQCIGEDGVQHQFLEAWVPDHQPCQICTCLSGRKVNCTTQPCPTAKAPTCGLCEVARLRQNADQCCPEYECVCDPVSCDLPPVPHCERGLQPTLTNPGECRPNFTCACRKEECKRVSPPSCPPHRLPTLRKTQCCDEYECACNCVNSTVSCPLGYLASTATNDCGCTTTTCLPDKVCVHRSTIYPVGQFWEEGCDVCTCTDMEDAVMGLRVAQCSQKPCEDSCRSGFTYVLHEGECCGRCLPSACEVVTGSPRGDSQSSWKSVGSQWASPENPCLINECVRVKEEVFIQQRNVSCPQLEVPVCPSGFQLSCKTSACCPSCRCERMEACMLNGTVIGPGKTVMIDVCTTCRCMVQVGVISGFKLECRKTTCNPCPLGYKEENNTGECCGRCLPTACTIQLRGGQIMTLKRDETLQDGCDTHFCKVNERGEYFWEKRVTGCPPFDEHKCLAEGGKIMKIPGTCCDTCEEPECNDITARLQYVKVGSCKSEVEVDIHYCQGKCASKAMYSIDINDVQDQCSCCSPTRTEPMQVALHCTNGSVVYHEVLNAMECKCSPRKCSK",
+ "features": [
+  {
+   "type": "Signal",
+   "location": {
+    "start": {
+     "value": 1,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 22,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "3495266"
+    }
+   ]
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 23,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 763,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "von Willebrand antigen 2",
+   "featureId": "PRO_0000022682"
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 764,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2813,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "von Willebrand factor",
+   "featureId": "PRO_0000022683"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 33,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 201,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFD 1",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00580"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 295,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 348,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "TIL 1"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 386,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 560,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFD 2",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00580"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 652,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 707,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "TIL 2"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 776,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 827,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "TIL 3"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 865,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1032,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFD 3",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00580"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 1146,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1196,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "TIL 4"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 1277,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1453,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFA 1; binding site for platelet glycoprotein Ib",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00219"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 1498,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1665,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFA 2",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00219"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 1691,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 1871,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFA 3; main binding site for collagens type I and III",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00219"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 1948,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2124,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFD 4",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00580"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 2255,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2328,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFC 1",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00220"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 2429,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2495,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFC 2",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00220"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 2580,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2645,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "VWFC 3",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00220"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 2724,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2812,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "CTCK",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00039"
+    }
+   ]
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 764,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 787,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Amino-terminal"
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 788,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 833,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "E1"
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 826,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 853,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "CX"
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 2216,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 2261,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "E2"
+  }
+ ],
+ "pdb": [
+  "1AO3",
+  "1ATZ",
+  "1AUQ",
+  "1FE8",
+  "1FNS",
+  "1IJB",
+  "1IJK",
+  "1M10",
+  "1OAK",
+  "1SQ0",
+  "1U0N",
+  "1UEX",
+  "2ADF",
+  "2MHP",
+  "2MHQ",
+  "3GXB",
+  "3HXO",
+  "3HXQ",
+  "3PPV",
+  "3PPW",
+  "3PPX",
+  "3PPY",
+  "3ZQK",
+  "4C29",
+  "4C2A",
+  "4C2B",
+  "4DMU",
+  "4NT5",
+  "5BV8",
+  "6FWN",
+  "6N29",
+  "7EOW",
+  "7F49",
+  "7KWO",
+  "7P4N",
+  "7PMV",
+  "7PNF",
+  "7WN3",
+  "7WN4",
+  "7WN6",
+  "7WPP",
+  "7WPQ",
+  "7WPR",
+  "7WPS",
+  "7WQT",
+  "7ZWH",
+  "8D3C",
+  "8D3D"
+ ]
+}

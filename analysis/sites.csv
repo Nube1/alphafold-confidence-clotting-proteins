@@ -1,0 +1,1172 @@
+protein,position,category,pLDDT,primary,any_entry,domain,region
+FVIII,1,uncertain,41.88,0,0,0,Signal
+FVIII,9,uncertain,58.69,0,0,0,Signal
+FVIII,12,uncertain,49.75,0,0,0,Signal
+FVIII,22,uncertain,91.25,1,1,1,A1
+FVIII,26,P,95.44,1,1,1,A1
+FVIII,30,P,92.69,1,1,1,A1
+FVIII,34,mixed,86.94,1,1,1,A1
+FVIII,35,P,87.62,1,1,1,A1
+FVIII,41,P,50.0,1,1,1,A1
+FVIII,53,uncertain,31.8,1,1,1,A1
+FVIII,64,uncertain,81.38,1,1,1,A1
+FVIII,73,P,94.31,1,1,1,A1
+FVIII,74,uncertain,90.69,1,1,1,A1
+FVIII,81,uncertain,89.94,1,1,1,A1
+FVIII,82,uncertain,90.0,1,1,1,A1
+FVIII,88,P,90.75,1,1,1,A1
+FVIII,89,P,89.75,1,1,1,A1
+FVIII,92,mixed,93.5,1,1,1,A1
+FVIII,99,P,92.31,1,1,1,A1
+FVIII,103,P,93.75,1,1,1,A1
+FVIII,104,P,94.88,1,1,1,A1
+FVIII,108,P,96.25,1,1,1,A1
+FVIII,110,P,94.69,1,1,1,A1
+FVIII,112,P,91.38,1,1,1,A1
+FVIII,117,P,95.81,1,1,1,A1
+FVIII,119,uncertain,95.88,1,1,1,A1
+FVIII,120,uncertain,94.75,1,1,1,A1
+FVIII,126,P,90.06,1,1,1,A1
+FVIII,128,P,92.94,1,1,1,A1
+FVIII,130,P,92.12,1,1,1,A1
+FVIII,132,P,91.56,1,1,1,A1
+FVIII,133,P,90.31,1,1,1,A1
+FVIII,135,P,87.12,1,1,1,A1
+FVIII,137,P,83.75,1,1,1,A1
+FVIII,152,uncertain,93.31,1,1,1,A1
+FVIII,154,mixed,93.81,1,1,1,A1
+FVIII,159,P,92.62,1,1,1,A1
+FVIII,164,P,89.12,1,1,1,A1
+FVIII,165,P,92.38,1,1,1,A1
+FVIII,169,uncertain,89.56,1,1,1,A1
+FVIII,170,P,87.69,1,1,1,A1
+FVIII,173,P,94.0,1,1,1,A1
+FVIII,174,mixed,95.56,1,1,1,A1
+FVIII,181,P,94.19,1,1,1,A1
+FVIII,185,P,94.06,1,1,1,A1
+FVIII,186,P,94.75,1,1,1,A1
+FVIII,188,uncertain,93.94,1,1,1,A1
+FVIII,189,P,92.69,1,1,1,A1
+FVIII,192,P,94.75,1,1,1,A1
+FVIII,194,uncertain,96.0,1,1,1,A1
+FVIII,200,P,87.69,1,1,1,A1
+FVIII,201,mixed,78.62,1,1,1,A1
+FVIII,214,uncertain,92.31,1,1,1,A1
+FVIII,215,B,94.31,1,1,1,A1
+FVIII,217,P,94.88,1,1,1,A1
+FVIII,222,P,91.0,1,1,1,A1
+FVIII,224,P,87.44,1,1,1,A1
+FVIII,228,P,88.0,1,1,1,A1
+FVIII,234,uncertain,30.5,0,1,1,A1
+FVIII,243,P,30.64,1,1,1,A1
+FVIII,245,P,46.16,1,1,1,A1
+FVIII,250,uncertain,88.94,1,1,1,A1
+FVIII,254,P,93.62,1,1,1,A1
+FVIII,256,P,92.69,1,1,1,A1
+FVIII,262,P,89.19,1,1,1,A1
+FVIII,265,uncertain,90.12,1,1,1,A1
+FVIII,278,P,92.88,1,1,1,A1
+FVIII,279,P,92.06,1,1,1,A1
+FVIII,281,P,89.38,1,1,1,A1
+FVIII,285,P,90.12,1,1,1,A1
+FVIII,291,P,85.31,1,1,1,A1
+FVIII,293,P,88.06,1,1,1,A1
+FVIII,294,P,90.19,1,1,1,A1
+FVIII,299,P,84.69,1,1,1,A1
+FVIII,301,P,91.25,1,1,1,A1
+FVIII,308,P,87.94,1,1,1,A1
+FVIII,309,uncertain,82.5,1,1,1,A1
+FVIII,312,P,94.62,1,1,1,A1
+FVIII,314,P,94.0,1,1,1,A1
+FVIII,315,uncertain,92.62,1,1,1,A1
+FVIII,323,P,86.31,1,1,1,A1
+FVIII,327,P,92.44,1,1,1,A1
+FVIII,328,P,91.81,1,1,1,A1
+FVIII,329,P,91.44,1,1,1,A1
+FVIII,330,B,87.25,1,1,1,A1
+FVIII,331,P,86.69,1,1,1,A1
+FVIII,340,P,90.81,1,1,1,A1
+FVIII,344,P,91.88,1,1,1,A1
+FVIII,348,P,80.25,1,1,1,A1
+FVIII,355,B,32.91,0,0,0,a1 linker
+FVIII,365,P,38.44,0,0,0,a1 linker
+FVIII,390,P,35.69,1,1,0,a1 linker
+FVIII,391,P,30.25,1,1,0,a1 linker
+FVIII,392,P,36.41,1,1,0,a1 linker
+FVIII,394,uncertain,51.38,1,1,0,a1 linker
+FVIII,405,uncertain,95.62,1,1,1,A2
+FVIII,409,P,95.19,1,1,1,A2
+FVIII,411,uncertain,93.94,1,1,1,A2
+FVIII,415,P,88.81,1,1,1,A2
+FVIII,422,P,59.38,1,1,1,A2
+FVIII,427,uncertain,82.19,1,1,1,A2
+FVIII,431,P,86.31,1,1,1,A2
+FVIII,434,uncertain,78.56,1,1,1,A2
+FVIII,439,P,87.81,1,1,1,A2
+FVIII,444,P,95.19,1,1,1,A2
+FVIII,446,uncertain,94.06,1,1,1,A2
+FVIII,448,uncertain,93.25,1,1,1,A2
+FVIII,450,P,93.81,1,1,1,A2
+FVIII,455,P,89.12,1,1,1,A2
+FVIII,458,P,88.56,1,1,1,A2
+FVIII,463,B,76.38,1,1,1,A2
+FVIII,473,P,87.88,1,1,1,A2
+FVIII,480,uncertain,93.62,1,1,1,A2
+FVIII,486,uncertain,95.5,1,1,1,A2
+FVIII,488,P,93.31,1,1,1,A2
+FVIII,494,P,94.06,1,1,1,A2
+FVIII,498,P,84.5,1,1,1,A2
+FVIII,501,uncertain,85.75,1,1,1,A2
+FVIII,502,P,87.44,1,1,1,A2
+FVIII,503,B,87.62,1,1,1,A2
+FVIII,525,uncertain,89.5,1,1,1,A2
+FVIII,530,P,92.75,1,1,1,A2
+FVIII,534,P,90.88,1,1,1,A2
+FVIII,541,P,86.25,1,1,1,A2
+FVIII,544,P,84.69,1,1,1,A2
+FVIII,546,P,85.75,1,1,1,A2
+FVIII,547,P,90.0,1,1,1,A2
+FVIII,550,P,93.5,1,1,1,A2
+FVIII,551,uncertain,93.56,1,1,1,A2
+FVIII,552,P,94.44,1,1,1,A2
+FVIII,554,P,93.38,1,1,1,A2
+FVIII,556,uncertain,88.88,1,1,1,A2
+FVIII,561,P,93.44,1,1,1,A2
+FVIII,566,P,95.0,1,1,1,A2
+FVIII,571,uncertain,92.56,1,1,1,A2
+FVIII,575,uncertain,77.62,1,1,1,A2
+FVIII,576,uncertain,71.94,1,1,1,A2
+FVIII,577,P,74.0,1,1,1,A2
+FVIII,584,P,68.5,1,1,1,A2
+FVIII,585,P,65.12,1,1,1,A2
+FVIII,593,P,94.31,1,1,1,A2
+FVIII,594,uncertain,94.88,1,1,1,A2
+FVIII,595,P,94.0,1,1,1,A2
+FVIII,602,mixed,90.62,1,1,1,A2
+FVIII,603,P,93.88,1,1,1,A2
+FVIII,604,P,94.12,1,1,1,A2
+FVIII,605,P,94.81,1,1,1,A2
+FVIII,609,P,92.62,1,1,1,A2
+FVIII,610,B,89.88,1,1,1,A2
+FVIII,612,P,89.25,1,1,1,A2
+FVIII,616,uncertain,81.56,1,1,1,A2
+FVIII,631,P,91.81,1,1,1,A2
+FVIII,633,P,92.69,1,1,1,A2
+FVIII,636,P,93.69,1,1,1,A2
+FVIII,637,P,92.88,1,1,1,A2
+FVIII,651,P,85.56,1,1,1,A2
+FVIII,653,P,86.94,1,1,1,A2
+FVIII,657,uncertain,93.94,1,1,1,A2
+FVIII,663,P,83.62,1,1,1,A2
+FVIII,669,P,92.56,1,1,1,A2
+FVIII,677,P,92.25,1,1,1,A2
+FVIII,681,P,83.81,1,1,1,A2
+FVIII,682,P,88.56,1,1,1,A2
+FVIII,683,P,92.06,1,1,1,A2
+FVIII,689,uncertain,92.38,1,1,1,A2
+FVIII,696,P,92.94,1,1,1,A2
+FVIII,698,uncertain,89.94,1,1,1,A2
+FVIII,700,P,88.81,1,1,1,A2
+FVIII,701,P,89.56,1,1,1,A2
+FVIII,713,P,85.69,1,1,1,A2
+FVIII,717,P,86.81,1,1,1,A2
+FVIII,721,P,90.75,1,1,1,A2
+FVIII,723,P,91.81,1,1,1,A2
+FVIII,738,B,40.16,1,1,0,a2 linker
+FVIII,739,P,32.38,1,1,0,a2 linker
+FVIII,745,uncertain,35.16,0,0,0,a2 linker
+FVIII,748,uncertain,35.88,0,0,0,a2 linker
+FVIII,767,uncertain,32.03,0,0,0,B
+FVIII,779,uncertain,26.86,0,0,0,B
+FVIII,793,uncertain,24.62,0,0,0,B
+FVIII,814,uncertain,22.25,0,0,0,B
+FVIII,818,B,30.59,0,0,0,B
+FVIII,841,uncertain,37.62,0,0,0,B
+FVIII,845,B,28.33,0,0,0,B
+FVIII,858,uncertain,32.31,0,0,0,B
+FVIII,865,uncertain,25.73,0,0,0,B
+FVIII,873,uncertain,26.94,0,0,0,B
+FVIII,895,B,25.95,0,0,0,B
+FVIII,899,B,26.3,0,0,0,B
+FVIII,907,uncertain,23.75,0,0,0,B
+FVIII,911,uncertain,27.31,0,0,0,B
+FVIII,924,uncertain,25.06,0,0,0,B
+FVIII,926,uncertain,29.27,0,0,0,B
+FVIII,935,uncertain,23.8,0,0,0,B
+FVIII,947,P,30.22,0,0,0,B
+FVIII,949,B,23.58,0,0,0,B
+FVIII,951,uncertain,24.08,0,0,0,B
+FVIII,963,P,29.06,0,0,0,B
+FVIII,983,B,29.73,0,0,0,B
+FVIII,985,uncertain,25.31,0,0,0,B
+FVIII,987,B,26.16,0,0,0,B
+FVIII,1022,B,29.59,0,0,0,B
+FVIII,1036,uncertain,31.88,0,0,0,B
+FVIII,1049,uncertain,25.53,0,0,0,B
+FVIII,1055,B,31.7,0,0,0,B
+FVIII,1057,P,30.16,0,0,0,B
+FVIII,1079,B,23.09,0,0,0,B
+FVIII,1088,B,31.53,0,0,0,B
+FVIII,1094,B,28.03,0,0,0,B
+FVIII,1118,uncertain,29.62,0,0,0,B
+FVIII,1121,uncertain,25.53,0,0,0,B
+FVIII,1126,B,24.92,0,0,0,B
+FVIII,1137,uncertain,27.61,0,0,0,B
+FVIII,1178,uncertain,26.22,0,0,0,B
+FVIII,1201,uncertain,25.67,0,0,0,B
+FVIII,1207,uncertain,28.39,0,0,0,B
+FVIII,1225,uncertain,28.8,0,0,0,B
+FVIII,1227,uncertain,26.3,0,0,0,B
+FVIII,1234,uncertain,27.5,0,0,0,B
+FVIII,1244,uncertain,25.05,0,0,0,B
+FVIII,1248,uncertain,25.44,0,0,0,B
+FVIII,1261,uncertain,32.22,0,0,0,B
+FVIII,1279,uncertain,27.47,0,0,0,B
+FVIII,1295,B,23.39,0,0,0,B
+FVIII,1303,uncertain,28.3,0,0,0,B
+FVIII,1323,uncertain,31.84,0,0,0,B
+FVIII,1327,B,30.27,0,0,0,B
+FVIII,1329,uncertain,24.91,0,0,0,B
+FVIII,1347,uncertain,23.64,0,0,0,B
+FVIII,1349,uncertain,25.95,0,0,0,B
+FVIII,1367,P,26.3,0,0,0,B
+FVIII,1388,uncertain,24.56,0,0,0,B
+FVIII,1404,uncertain,27.59,0,0,0,B
+FVIII,1412,uncertain,28.7,0,0,0,B
+FVIII,1425,B,31.8,0,0,0,B
+FVIII,1434,uncertain,30.83,0,0,0,B
+FVIII,1445,B,25.62,0,0,0,B
+FVIII,1454,uncertain,28.0,0,0,0,B
+FVIII,1456,uncertain,27.7,0,0,0,B
+FVIII,1458,uncertain,29.89,0,0,0,B
+FVIII,1471,uncertain,24.64,0,0,0,B
+FVIII,1481,uncertain,24.8,0,0,0,B
+FVIII,1503,B,26.59,0,0,0,B
+FVIII,1511,uncertain,26.97,0,0,0,B
+FVIII,1560,B,38.91,0,0,0,B
+FVIII,1583,uncertain,35.56,0,0,0,B
+FVIII,1587,B,27.77,0,0,0,B
+FVIII,1607,uncertain,31.95,0,0,0,B
+FVIII,1610,P,32.44,0,0,0,B
+FVIII,1634,uncertain,29.38,0,0,0,B
+FVIII,1638,B,30.81,0,0,0,B
+FVIII,1669,uncertain,27.69,0,0,0,a3
+FVIII,1670,uncertain,25.09,0,0,0,a3
+FVIII,1671,uncertain,24.2,0,0,0,a3
+FVIII,1675,uncertain,27.41,0,0,0,a3
+FVIII,1681,uncertain,31.77,0,0,0,a3
+FVIII,1688,P,30.08,0,0,0,a3
+FVIII,1699,P,41.31,0,1,0,a3
+FVIII,1707,uncertain,31.77,0,0,0,a3
+FVIII,1708,P,27.55,1,1,0,a3
+FVIII,1711,uncertain,43.34,1,1,0,a3
+FVIII,1715,P,88.38,1,1,1,A3
+FVIII,1716,uncertain,91.62,1,1,1,A3
+FVIII,1717,P,92.31,1,1,1,A3
+FVIII,1722,uncertain,95.56,1,1,1,A3
+FVIII,1723,P,95.62,1,1,1,A3
+FVIII,1728,P,85.0,1,1,1,A3
+FVIII,1729,P,72.88,1,1,1,A3
+FVIII,1734,B,42.53,1,1,1,A3
+FVIII,1740,P,45.91,1,1,1,A3
+FVIII,1756,uncertain,92.5,1,1,1,A3
+FVIII,1764,P,85.56,1,1,1,A3
+FVIII,1768,P,82.12,1,1,1,A3
+FVIII,1769,P,79.69,1,1,1,A3
+FVIII,1770,P,84.5,1,1,1,A3
+FVIII,1775,P,92.94,1,1,1,A3
+FVIII,1779,P,94.06,1,1,1,A3
+FVIII,1791,P,93.94,1,1,1,A3
+FVIII,1794,P,95.69,1,1,1,A3
+FVIII,1800,P,91.94,1,1,1,A3
+FVIII,1803,P,93.19,1,1,1,A3
+FVIII,1806,P,90.69,1,1,1,A3
+FVIII,1814,P,55.59,1,1,1,A3
+FVIII,1836,P,90.81,1,1,1,A3
+FVIII,1842,P,91.44,1,1,1,A3
+FVIII,1843,P,90.81,1,1,1,A3
+FVIII,1844,P,91.81,1,1,1,A3
+FVIII,1845,P,89.19,1,1,1,A3
+FVIII,1849,uncertain,93.25,1,1,1,A3
+FVIII,1854,uncertain,94.94,1,1,1,A3
+FVIII,1859,uncertain,89.69,1,1,1,A3
+FVIII,1860,uncertain,89.69,1,1,1,A3
+FVIII,1861,uncertain,87.94,1,1,1,A3
+FVIII,1865,P,92.5,1,1,1,A3
+FVIII,1867,P,93.12,1,1,1,A3
+FVIII,1869,P,92.44,1,1,1,A3
+FVIII,1873,P,96.19,1,1,1,A3
+FVIII,1883,uncertain,82.06,1,1,1,A3
+FVIII,1889,P,83.75,1,1,1,A3
+FVIII,1899,P,95.56,1,1,1,A3
+FVIII,1904,P,91.06,1,1,1,A3
+FVIII,1936,P,89.06,1,1,1,A3
+FVIII,1938,P,93.0,1,1,1,A3
+FVIII,1939,mixed,93.06,1,1,1,A3
+FVIII,1941,P,94.94,1,1,1,A3
+FVIII,1951,P,93.81,1,1,1,A3
+FVIII,1952,P,94.06,1,1,1,A3
+FVIII,1955,uncertain,91.0,1,1,1,A3
+FVIII,1959,P,94.94,1,1,1,A3
+FVIII,1960,P,96.19,1,1,1,A3
+FVIII,1966,P,90.38,1,1,1,A3
+FVIII,1967,P,85.19,1,1,1,A3
+FVIII,1968,uncertain,86.31,1,1,1,A3
+FVIII,1973,P,93.94,1,1,1,A3
+FVIII,1979,P,88.5,1,1,1,A3
+FVIII,1980,P,93.69,1,1,1,A3
+FVIII,1981,P,94.81,1,1,1,A3
+FVIII,1984,uncertain,93.44,1,1,1,A3
+FVIII,1985,P,91.06,1,1,1,A3
+FVIII,1993,uncertain,93.5,1,1,1,A3
+FVIII,1999,uncertain,91.62,1,1,1,A3
+FVIII,2000,P,87.12,1,1,1,A3
+FVIII,2004,uncertain,95.62,1,1,1,A3
+FVIII,2015,P,94.88,1,1,1,A3
+FVIII,2016,P,94.12,1,1,1,A3
+FVIII,2018,P,93.81,1,1,1,A3
+FVIII,2023,P,91.06,1,1,1,A3
+FVIII,2026,uncertain,88.31,1,1,1,A3
+FVIII,2028,P,87.75,1,1,1,A3
+FVIII,2030,P,93.88,1,1,1,A3
+FVIII,2035,P,94.69,1,1,1,A3
+FVIII,2038,P,88.69,1,1,1,A3
+FVIII,2040,P,89.19,1,1,1,C1
+FVIII,2041,uncertain,87.56,1,1,1,C1
+FVIII,2055,uncertain,94.0,1,1,1,C1
+FVIII,2065,P,90.94,1,1,1,C1
+FVIII,2088,P,92.0,1,1,1,C1
+FVIII,2091,P,94.81,1,1,1,C1
+FVIII,2093,P,96.0,1,1,1,C1
+FVIII,2096,uncertain,88.88,1,1,1,C1
+FVIII,2099,P,94.19,1,1,1,C1
+FVIII,2100,uncertain,94.94,1,1,1,C1
+FVIII,2102,P,93.88,1,1,1,C1
+FVIII,2107,P,93.31,1,1,1,C1
+FVIII,2108,uncertain,94.06,1,1,1,C1
+FVIII,2109,P,90.69,1,1,1,C1
+FVIII,2116,uncertain,93.69,1,1,1,C1
+FVIII,2120,P,94.81,1,1,1,C1
+FVIII,2121,uncertain,94.38,1,1,1,C1
+FVIII,2124,P,94.69,1,1,1,C1
+FVIII,2125,mixed,93.62,1,1,1,C1
+FVIII,2134,P,92.12,1,1,1,C1
+FVIII,2135,P,85.81,1,1,1,C1
+FVIII,2138,P,66.25,1,1,1,C1
+FVIII,2145,P,92.0,1,1,1,C1
+FVIII,2146,P,92.75,1,1,1,C1
+FVIII,2147,uncertain,91.75,1,1,1,C1
+FVIII,2148,P,94.31,1,1,1,C1
+FVIII,2150,uncertain,91.0,1,1,1,C1
+FVIII,2152,P,88.75,1,1,1,C1
+FVIII,2169,P,95.31,1,1,1,C1
+FVIII,2172,P,95.38,1,1,1,C1
+FVIII,2173,P,92.5,1,1,1,C1
+FVIII,2178,P,91.62,1,1,1,C1
+FVIII,2182,P,95.75,1,1,1,C1
+FVIII,2183,P,95.0,1,1,1,C1
+FVIII,2184,P,95.12,1,1,1,C1
+FVIII,2185,P,95.75,1,1,1,C1
+FVIII,2192,P,89.12,1,1,0,Unassigned
+FVIII,2198,P,90.0,1,1,1,C2
+FVIII,2206,P,93.31,1,1,1,C2
+FVIII,2208,P,93.94,1,1,1,C2
+FVIII,2211,P,95.12,1,1,1,C2
+FVIII,2213,P,93.44,1,1,1,C2
+FVIII,2218,uncertain,77.25,1,1,1,C2
+FVIII,2220,P,82.0,1,1,1,C2
+FVIII,2227,P,94.69,1,1,1,C2
+FVIII,2228,P,95.31,1,1,1,C2
+FVIII,2229,P,92.44,1,1,1,C2
+FVIII,2233,P,85.69,1,1,1,C2
+FVIII,2237,mixed,93.88,1,1,1,C2
+FVIII,2240,P,95.0,1,1,1,C2
+FVIII,2242,B,92.94,1,1,1,C2
+FVIII,2248,P,95.19,1,1,1,C2
+FVIII,2251,uncertain,96.25,1,1,1,C2
+FVIII,2252,P,95.19,1,1,1,C2
+FVIII,2257,B,89.5,1,1,1,C2
+FVIII,2259,P,92.19,1,1,1,C2
+FVIII,2265,P,93.5,1,1,1,C2
+FVIII,2271,P,81.56,1,1,1,C2
+FVIII,2273,uncertain,91.88,1,1,1,C2
+FVIII,2274,P,94.25,1,1,1,C2
+FVIII,2278,uncertain,95.81,1,1,1,C2
+FVIII,2290,P,92.12,1,1,1,C2
+FVIII,2291,uncertain,92.12,1,1,1,C2
+FVIII,2307,P,90.0,1,1,1,C2
+FVIII,2310,uncertain,85.81,1,1,1,C2
+FVIII,2311,P,89.81,1,1,1,C2
+FVIII,2317,P,83.69,1,1,1,C2
+FVIII,2319,P,86.19,1,1,1,C2
+FVIII,2323,P,92.06,1,1,1,C2
+FVIII,2326,P,96.44,1,1,1,C2
+FVIII,2331,uncertain,95.19,1,1,1,C2
+FVIII,2339,P,96.0,1,1,1,C2
+FVIII,2341,P,94.44,1,1,1,C2
+FIX,3,B,38.38,0,0,0,Signal
+FIX,7,B,40.78,0,0,0,Signal
+FIX,15,uncertain,64.06,0,0,0,Signal
+FIX,18,P,65.5,0,0,0,Signal
+FIX,23,P,59.0,0,0,0,Signal
+FIX,26,uncertain,54.16,0,0,0,Signal
+FIX,27,P,58.19,0,0,0,Signal
+FIX,28,P,56.38,0,0,0,Signal
+FIX,29,P,64.19,0,1,0,Propeptide
+FIX,30,P,70.25,0,1,0,Propeptide
+FIX,36,B,71.81,0,1,0,Propeptide
+FIX,37,P,72.81,0,1,0,Propeptide
+FIX,39,B,68.06,0,1,0,Propeptide
+FIX,41,uncertain,65.88,0,1,0,Propeptide
+FIX,43,P,60.59,0,1,0,Propeptide
+FIX,44,B,61.16,0,1,0,Propeptide
+FIX,46,P,63.38,0,1,0,Propeptide
+FIX,48,P,49.28,0,1,1,Gla
+FIX,50,P,58.25,0,1,1,Gla
+FIX,54,P,64.94,0,1,1,Gla
+FIX,55,P,70.62,0,1,1,Gla
+FIX,59,B,87.31,0,1,1,Gla
+FIX,61,uncertain,86.38,0,1,1,Gla
+FIX,63,uncertain,86.56,0,1,1,Gla
+FIX,64,P,89.44,0,1,1,Gla
+FIX,65,uncertain,86.38,0,1,1,Gla
+FIX,66,P,85.44,0,1,1,Gla
+FIX,69,P,88.81,0,1,1,Gla
+FIX,73,P,90.31,0,1,1,Gla
+FIX,75,P,92.31,0,1,1,Gla
+FIX,76,P,89.94,0,1,1,Gla
+FIX,79,P,89.94,0,1,1,Gla
+FIX,84,mixed,92.56,0,1,1,Gla
+FIX,87,P,90.94,0,1,1,Gla
+FIX,88,uncertain,91.25,0,1,1,Gla
+FIX,91,P,90.06,0,1,1,Gla
+FIX,93,P,90.12,0,1,1,EGF1
+FIX,94,P,90.25,0,1,1,EGF1
+FIX,95,P,90.88,0,1,1,EGF1
+FIX,96,P,92.38,0,1,1,EGF1
+FIX,101,P,96.12,0,1,1,EGF1
+FIX,102,P,96.94,0,1,1,EGF1
+FIX,105,P,90.12,0,1,1,EGF1
+FIX,106,P,94.38,0,1,1,EGF1
+FIX,110,P,91.25,0,1,1,EGF1
+FIX,115,P,94.31,0,1,1,EGF1
+FIX,119,P,92.25,0,1,1,EGF1
+FIX,122,mixed,79.69,0,1,1,EGF1
+FIX,123,P,86.5,0,1,1,EGF1
+FIX,128,P,93.31,0,1,1,EGF1
+FIX,134,P,84.94,1,1,1,EGF2
+FIX,136,P,77.69,1,1,1,EGF2
+FIX,138,P,83.69,1,1,1,EGF2
+FIX,139,P,83.75,1,1,1,EGF2
+FIX,141,P,89.56,1,1,1,EGF2
+FIX,142,uncertain,90.44,1,1,1,EGF2
+FIX,144,uncertain,91.81,1,1,1,EGF2
+FIX,153,P,88.19,1,1,1,EGF2
+FIX,155,P,93.62,1,1,1,EGF2
+FIX,156,uncertain,94.5,1,1,1,EGF2
+FIX,160,P,92.94,1,1,1,EGF2
+FIX,161,P,95.56,1,1,1,EGF2
+FIX,162,uncertain,95.62,1,1,1,EGF2
+FIX,166,P,92.0,1,1,1,EGF2
+FIX,169,P,94.38,1,1,1,EGF2
+FIX,170,P,95.19,1,1,1,EGF2
+FIX,173,uncertain,95.31,1,1,0,Unassigned
+FIX,174,P,94.94,1,1,0,Unassigned
+FIX,175,B,94.0,1,1,0,Unassigned
+FIX,178,P,96.31,1,1,0,Unassigned
+FIX,181,P,92.38,1,1,0,Unassigned
+FIX,191,P,36.25,0,1,0,Unassigned
+FIX,194,B,30.03,0,0,0,Activation peptide
+FIX,195,B,32.59,0,0,0,Activation peptide
+FIX,197,B,33.75,0,0,0,Activation peptide
+FIX,199,uncertain,27.97,0,0,0,Activation peptide
+FIX,205,uncertain,27.73,0,0,0,Activation peptide
+FIX,213,uncertain,29.83,0,0,0,Activation peptide
+FIX,220,B,28.08,0,0,0,Activation peptide
+FIX,226,P,39.16,0,0,0,Activation peptide
+FIX,227,B,46.34,1,1,1,Peptidase S1
+FIX,228,P,50.66,1,1,1,Peptidase S1
+FIX,233,P,91.88,1,1,1,Peptidase S1
+FIX,235,uncertain,92.75,1,1,1,Peptidase S1
+FIX,236,P,93.5,1,1,1,Peptidase S1
+FIX,237,P,94.88,1,1,1,Peptidase S1
+FIX,238,B,96.44,1,1,1,Peptidase S1
+FIX,240,P,98.06,1,1,1,Peptidase S1
+FIX,244,P,91.69,1,1,1,Peptidase S1
+FIX,247,uncertain,58.47,1,1,1,Peptidase S1
+FIX,252,P,89.44,1,1,1,Peptidase S1
+FIX,257,B,97.5,1,1,1,Peptidase S1
+FIX,262,P,98.12,1,1,1,Peptidase S1
+FIX,266,P,94.94,1,1,1,Peptidase S1
+FIX,267,uncertain,91.5,1,1,1,Peptidase S1
+FIX,268,P,90.56,1,1,1,Peptidase S1
+FIX,279,P,96.88,1,1,1,Peptidase S1
+FIX,280,P,95.69,1,1,1,Peptidase S1
+FIX,282,mixed,93.25,1,1,1,Peptidase S1
+FIX,285,uncertain,86.19,1,1,1,Peptidase S1
+FIX,286,uncertain,87.56,1,1,1,Peptidase S1
+FIX,291,P,95.75,1,1,1,Peptidase S1
+FIX,294,P,96.94,1,1,1,Peptidase S1
+FIX,296,P,95.31,1,1,1,Peptidase S1
+FIX,297,P,94.81,1,1,1,Peptidase S1
+FIX,303,B,95.88,1,1,1,Peptidase S1
+FIX,305,P,96.0,1,1,1,Peptidase S1
+FIX,312,uncertain,91.62,1,1,1,Peptidase S1
+FIX,315,P,96.25,1,1,1,Peptidase S1
+FIX,316,P,97.62,1,1,1,Peptidase S1
+FIX,317,mixed,96.75,1,1,1,Peptidase S1
+FIX,320,mixed,97.12,1,1,1,Peptidase S1
+FIX,323,B,98.12,1,1,1,Peptidase S1
+FIX,324,uncertain,98.0,1,1,1,Peptidase S1
+FIX,327,uncertain,97.06,1,1,1,Peptidase S1
+FIX,328,uncertain,95.75,1,1,1,Peptidase S1
+FIX,331,B,97.62,1,1,1,Peptidase S1
+FIX,333,mixed,97.69,1,1,1,Peptidase S1
+FIX,335,P,96.88,1,1,1,Peptidase S1
+FIX,337,P,93.56,1,1,1,Peptidase S1
+FIX,342,P,92.31,1,1,1,Peptidase S1
+FIX,344,P,88.12,1,1,1,Peptidase S1
+FIX,349,uncertain,75.5,1,1,1,Peptidase S1
+FIX,350,B,90.31,1,1,1,Peptidase S1
+FIX,353,P,93.19,1,1,1,Peptidase S1
+FIX,354,P,92.5,1,1,1,Peptidase S1
+FIX,355,P,91.19,1,1,1,Peptidase S1
+FIX,357,P,75.12,1,1,1,Peptidase S1
+FIX,358,uncertain,63.28,1,1,1,Peptidase S1
+FIX,360,mixed,52.75,1,1,1,Peptidase S1
+FIX,363,P,59.75,1,1,1,Peptidase S1
+FIX,369,P,91.12,1,1,1,Peptidase S1
+FIX,372,P,88.88,1,1,1,Peptidase S1
+FIX,374,P,91.19,1,1,1,Peptidase S1
+FIX,379,P,92.62,1,1,1,Peptidase S1
+FIX,380,P,95.38,1,1,1,Peptidase S1
+FIX,382,P,93.0,1,1,1,Peptidase S1
+FIX,383,mixed,94.44,1,1,1,Peptidase S1
+FIX,384,P,93.88,1,1,1,Peptidase S1
+FIX,392,P,94.5,1,1,1,Peptidase S1
+FIX,394,P,96.31,1,1,1,Peptidase S1
+FIX,395,P,95.44,1,1,1,Peptidase S1
+FIX,396,P,93.88,1,1,1,Peptidase S1
+FIX,397,P,92.75,1,1,1,Peptidase S1
+FIX,398,P,90.0,1,1,1,Peptidase S1
+FIX,399,uncertain,86.81,1,1,1,Peptidase S1
+FIX,404,uncertain,66.62,1,1,1,Peptidase S1
+FIX,405,mixed,62.53,1,1,1,Peptidase S1
+FIX,406,P,63.91,1,1,1,Peptidase S1
+FIX,410,P,79.31,1,1,1,Peptidase S1
+FIX,411,P,86.88,1,1,1,Peptidase S1
+FIX,412,mixed,90.81,1,1,1,Peptidase S1
+FIX,414,P,96.56,1,1,1,Peptidase S1
+FIX,419,mixed,86.62,1,1,1,Peptidase S1
+FIX,424,P,96.12,1,1,1,Peptidase S1
+FIX,430,P,91.5,1,1,1,Peptidase S1
+FIX,431,mixed,86.81,1,1,1,Peptidase S1
+FIX,432,P,77.62,1,1,1,Peptidase S1
+FIX,435,mixed,68.12,1,1,1,Peptidase S1
+FIX,436,P,66.0,1,1,1,Peptidase S1
+FIX,442,P,90.06,1,1,1,Peptidase S1
+FIX,443,P,93.12,1,1,1,Peptidase S1
+FIX,446,uncertain,96.94,1,1,1,Peptidase S1
+FIX,449,P,96.94,1,1,1,Peptidase S1
+FIX,453,P,97.5,1,1,1,Peptidase S1
+FIX,454,P,97.69,1,1,1,Peptidase S1
+FIX,461,B,63.56,1,1,0,Unassigned
+VWF,8,uncertain,31.75,0,0,0,Signal
+VWF,19,P,27.27,0,0,0,Signal
+VWF,26,uncertain,27.8,0,0,0,Unassigned
+VWF,39,P,87.62,0,1,1,D-type 1
+VWF,42,uncertain,92.56,0,1,1,D-type 1
+VWF,50,uncertain,91.12,0,1,1,D-type 1
+VWF,54,uncertain,89.44,0,1,1,D-type 1
+VWF,57,uncertain,90.38,0,1,1,D-type 1
+VWF,61,uncertain,95.19,0,1,1,D-type 1
+VWF,68,uncertain,75.06,0,1,1,D-type 1
+VWF,74,uncertain,94.56,0,1,1,D-type 1
+VWF,79,uncertain,84.62,0,1,1,D-type 1
+VWF,84,uncertain,94.88,0,1,1,D-type 1
+VWF,86,P,92.75,0,1,1,D-type 1
+VWF,90,uncertain,72.81,0,1,1,D-type 1
+VWF,102,uncertain,92.88,0,1,1,D-type 1
+VWF,113,P,86.44,0,1,1,D-type 1
+VWF,117,uncertain,75.56,0,1,1,D-type 1
+VWF,118,uncertain,83.81,0,1,1,D-type 1
+VWF,129,uncertain,92.31,0,1,1,D-type 1
+VWF,131,B,85.62,0,1,1,D-type 1
+VWF,137,uncertain,92.38,0,1,1,D-type 1
+VWF,138,uncertain,94.25,0,1,1,D-type 1
+VWF,141,P,88.88,0,1,1,D-type 1
+VWF,145,uncertain,91.88,0,1,1,D-type 1
+VWF,150,P,91.56,0,1,1,D-type 1
+VWF,156,uncertain,88.81,0,1,1,D-type 1
+VWF,160,uncertain,94.25,0,1,1,D-type 1
+VWF,164,uncertain,89.75,0,1,1,D-type 1
+VWF,166,uncertain,89.44,0,1,1,D-type 1
+VWF,171,uncertain,90.81,0,1,1,D-type 1
+VWF,182,uncertain,88.38,0,1,1,D-type 1
+VWF,191,mixed,93.44,0,1,1,D-type 1
+VWF,192,uncertain,92.38,0,1,1,D-type 1
+VWF,202,uncertain,59.6,0,1,0,Unassigned
+VWF,236,uncertain,90.88,0,1,0,Unassigned
+VWF,241,uncertain,91.56,0,1,0,Unassigned
+VWF,242,uncertain,91.91,0,1,0,Unassigned
+VWF,255,uncertain,76.375,0,1,0,Unassigned
+VWF,266,uncertain,88.81,0,1,0,Unassigned
+VWF,267,uncertain,89.78,0,1,0,Unassigned
+VWF,272,uncertain,91.94,0,1,0,Unassigned
+VWF,273,P,90.565,0,1,0,Unassigned
+VWF,275,P,91.845,0,1,0,Unassigned
+VWF,290,uncertain,80.47,0,1,0,Unassigned
+VWF,294,B,85.125,0,1,0,Unassigned
+VWF,309,uncertain,74.095,0,1,1,TIL 1
+VWF,318,mixed,55.22,0,1,1,TIL 1
+VWF,320,uncertain,51.2,0,1,1,TIL 1
+VWF,324,uncertain,67.94,0,1,1,TIL 1
+VWF,325,B,79.66,0,1,1,TIL 1
+VWF,334,uncertain,84.47,0,1,1,TIL 1
+VWF,340,uncertain,81.06,0,1,1,TIL 1
+VWF,343,uncertain,92.655,0,1,1,TIL 1
+VWF,346,B,89.565,0,1,1,TIL 1
+VWF,350,uncertain,90.59,0,1,0,Unassigned
+VWF,351,uncertain,88.375,0,1,0,Unassigned
+VWF,397,uncertain,96.845,0,1,1,D-type 2
+VWF,402,uncertain,92.94,0,1,1,D-type 2
+VWF,405,uncertain,91.88,0,1,1,D-type 2
+VWF,407,uncertain,90.88,0,1,1,D-type 2
+VWF,427,uncertain,96.25,0,1,1,D-type 2
+VWF,429,uncertain,94.12,0,1,1,D-type 2
+VWF,432,uncertain,82.88,0,1,1,D-type 2
+VWF,436,uncertain,67.62,0,1,1,D-type 2
+VWF,437,uncertain,71.62,0,1,1,D-type 2
+VWF,440,uncertain,89.69,0,1,1,D-type 2
+VWF,442,uncertain,92.75,0,1,1,D-type 2
+VWF,444,uncertain,96.44,0,1,1,D-type 2
+VWF,447,uncertain,94.12,0,1,1,D-type 2
+VWF,451,uncertain,88.88,0,1,1,D-type 2
+VWF,471,B,85.69,0,1,1,D-type 2
+VWF,482,uncertain,91.75,0,1,1,D-type 2
+VWF,484,mixed,81.12,0,1,1,D-type 2
+VWF,488,uncertain,69.62,0,1,1,D-type 2
+VWF,491,B,91.56,0,1,1,D-type 2
+VWF,495,uncertain,89.62,0,1,1,D-type 2
+VWF,499,uncertain,95.62,0,1,1,D-type 2
+VWF,505,uncertain,85.81,0,1,1,D-type 2
+VWF,521,mixed,96.38,0,1,1,D-type 2
+VWF,525,uncertain,96.31,0,1,1,D-type 2
+VWF,528,P,91.88,0,1,1,D-type 2
+VWF,530,uncertain,92.88,0,1,1,D-type 2
+VWF,532,uncertain,88.75,0,1,1,D-type 2
+VWF,534,uncertain,94.38,0,1,1,D-type 2
+VWF,536,mixed,95.0,0,1,1,D-type 2
+VWF,538,B,91.69,0,1,1,D-type 2
+VWF,542,P,92.44,0,1,1,D-type 2
+VWF,544,uncertain,87.94,0,1,1,D-type 2
+VWF,548,uncertain,91.44,0,1,1,D-type 2
+VWF,557,uncertain,71.88,0,1,1,D-type 2
+VWF,560,uncertain,83.94,0,1,1,D-type 2
+VWF,570,P,78.12,0,1,0,Unassigned
+VWF,576,B,78.94,0,1,0,Unassigned
+VWF,585,B,89.44,0,1,0,Unassigned
+VWF,594,uncertain,89.06,0,1,0,Unassigned
+VWF,599,uncertain,89.19,0,1,0,Unassigned
+VWF,606,B,84.25,0,1,0,Unassigned
+VWF,613,uncertain,84.37,0,1,0,Unassigned
+VWF,614,uncertain,78.845,0,1,0,Unassigned
+VWF,616,uncertain,73.5,0,1,0,Unassigned
+VWF,619,uncertain,76.345,0,1,0,Unassigned
+VWF,624,B,85.125,0,1,0,Unassigned
+VWF,629,uncertain,91.5,0,1,0,Unassigned
+VWF,631,uncertain,84.965,0,1,0,Unassigned
+VWF,634,uncertain,84.935,0,1,0,Unassigned
+VWF,639,uncertain,85.095,0,1,0,Unassigned
+VWF,641,P,85.25,0,1,0,Unassigned
+VWF,652,P,86.155,0,1,1,TIL 2
+VWF,653,uncertain,84.0,0,1,1,TIL 2
+VWF,655,uncertain,86.185,0,1,1,TIL 2
+VWF,661,uncertain,80.09,0,1,1,TIL 2
+VWF,662,uncertain,79.72,0,1,1,TIL 2
+VWF,670,uncertain,83.75,0,1,1,TIL 2
+VWF,671,uncertain,84.44,0,1,1,TIL 2
+VWF,675,uncertain,73.285,0,1,1,TIL 2
+VWF,687,P,87.655,0,1,1,TIL 2
+VWF,691,uncertain,87.0,0,1,1,TIL 2
+VWF,698,uncertain,78.69,0,1,1,TIL 2
+VWF,700,uncertain,88.315,0,1,1,TIL 2
+VWF,702,uncertain,93.03,0,1,1,TIL 2
+VWF,713,uncertain,66.905,0,1,0,Unassigned
+VWF,716,uncertain,84.0,0,1,0,Unassigned
+VWF,725,uncertain,55.86,0,1,0,Unassigned
+VWF,728,uncertain,72.655,0,1,0,Unassigned
+VWF,736,uncertain,83.41,0,1,0,Unassigned
+VWF,740,B,48.345,0,1,0,Unassigned
+VWF,745,uncertain,32.095,0,0,0,Unassigned
+VWF,754,uncertain,30.07,0,0,0,Unassigned
+VWF,760,P,32.839999999999996,0,0,0,Unassigned
+VWF,764,uncertain,44.315,0,1,0,Unassigned
+VWF,767,uncertain,79.44,0,1,0,Unassigned
+VWF,768,P,83.22,0,1,0,Unassigned
+VWF,769,uncertain,81.0,0,1,0,Unassigned
+VWF,770,uncertain,88.44,0,1,0,Unassigned
+VWF,771,uncertain,86.965,0,1,0,Unassigned
+VWF,775,uncertain,80.715,0,1,0,Unassigned
+VWF,778,uncertain,65.155,0,1,1,TIL 3
+VWF,780,uncertain,66.81,0,1,1,TIL 3
+VWF,781,uncertain,57.765,0,1,1,TIL 3
+VWF,782,uncertain,65.315,0,1,1,TIL 3
+VWF,788,P,84.905,0,1,1,TIL 3
+VWF,789,B,86.185,0,1,1,TIL 3
+VWF,790,uncertain,88.315,0,1,1,TIL 3
+VWF,791,P,89.91,0,1,1,TIL 3
+VWF,792,mixed,89.095,0,1,1,TIL 3
+VWF,795,P,86.0,0,1,1,TIL 3
+VWF,804,P,74.56,0,1,1,TIL 3
+VWF,812,uncertain,86.56,0,1,1,TIL 3
+VWF,813,uncertain,86.94,0,1,1,TIL 3
+VWF,816,P,88.88,0,1,1,TIL 3
+VWF,817,B,89.0,0,1,1,TIL 3
+VWF,826,uncertain,91.06,0,1,1,TIL 3
+VWF,837,B,92.69,0,1,0,Unassigned
+VWF,842,uncertain,89.38,0,1,0,Unassigned
+VWF,846,uncertain,84.0,0,1,0,Unassigned
+VWF,847,uncertain,86.06,0,1,0,Unassigned
+VWF,849,mixed,93.0,0,1,0,Unassigned
+VWF,852,uncertain,91.56,0,1,0,Unassigned
+VWF,854,P,87.88,0,1,0,Unassigned
+VWF,857,uncertain,92.62,0,1,0,Unassigned
+VWF,873,uncertain,89.12,0,1,1,D-type 3
+VWF,876,uncertain,95.44,0,1,1,D-type 3
+VWF,879,P,92.69,0,1,1,D-type 3
+VWF,893,uncertain,97.88,0,1,1,D-type 3
+VWF,895,P,97.12,0,1,1,D-type 3
+VWF,915,uncertain,71.06,0,1,1,D-type 3
+VWF,924,B,94.94,0,1,1,D-type 3
+VWF,939,uncertain,89.94,0,1,1,D-type 3
+VWF,947,uncertain,90.31,0,1,1,D-type 3
+VWF,960,uncertain,93.38,0,1,1,D-type 3
+VWF,967,B,89.88,0,1,1,D-type 3
+VWF,976,uncertain,92.38,0,1,1,D-type 3
+VWF,979,P,92.06,0,1,1,D-type 3
+VWF,982,uncertain,97.69,0,1,1,D-type 3
+VWF,994,P,97.25,0,1,1,D-type 3
+VWF,997,uncertain,95.69,0,1,1,D-type 3
+VWF,1008,uncertain,92.31,0,1,1,D-type 3
+VWF,1030,B,77.965,0,1,1,D-type 3
+VWF,1032,uncertain,84.97,0,1,1,D-type 3
+VWF,1035,uncertain,82.53,0,1,0,Unassigned
+VWF,1053,P,82.53,0,1,0,Unassigned
+VWF,1055,uncertain,83.97,0,1,0,Unassigned
+VWF,1056,uncertain,87.41,0,1,0,Unassigned
+VWF,1058,uncertain,86.34,0,1,0,Unassigned
+VWF,1059,uncertain,89.285,0,1,0,Unassigned
+VWF,1060,P,91.625,0,1,0,Unassigned
+VWF,1064,uncertain,88.22,0,1,0,Unassigned
+VWF,1077,uncertain,91.125,0,1,0,Unassigned
+VWF,1078,P,86.31,0,1,0,Unassigned
+VWF,1083,uncertain,90.16,0,1,0,Unassigned
+VWF,1084,uncertain,91.155,0,1,0,Unassigned
+VWF,1087,uncertain,86.31,0,1,0,Unassigned
+VWF,1094,uncertain,67.13,0,1,0,Unassigned
+VWF,1096,uncertain,65.095,0,1,0,Unassigned
+VWF,1098,uncertain,79.72,0,1,0,Unassigned
+VWF,1105,P,93.535,0,1,0,Unassigned
+VWF,1107,uncertain,95.28,0,1,0,Unassigned
+VWF,1120,P,92.72,0,1,0,Unassigned
+VWF,1122,uncertain,89.875,0,1,0,Unassigned
+VWF,1126,uncertain,89.97,0,1,0,Unassigned
+VWF,1127,uncertain,89.625,0,1,0,Unassigned
+VWF,1130,P,89.97,0,1,0,Unassigned
+VWF,1136,uncertain,58.485,0,1,0,Unassigned
+VWF,1142,uncertain,77.5,0,1,0,Unassigned
+VWF,1144,P,88.97,0,1,0,Unassigned
+VWF,1145,uncertain,91.185,0,1,0,Unassigned
+VWF,1146,P,93.065,0,1,1,TIL 4
+VWF,1149,P,94.78,0,1,1,TIL 4
+VWF,1151,uncertain,94.06,0,1,1,TIL 4
+VWF,1156,P,91.13,0,1,1,TIL 4
+VWF,1162,B,87.13,0,1,1,TIL 4
+VWF,1169,uncertain,95.125,0,1,1,TIL 4
+VWF,1172,uncertain,94.5,0,1,1,TIL 4
+VWF,1173,uncertain,93.5,0,1,1,TIL 4
+VWF,1177,uncertain,88.5,0,1,1,TIL 4
+VWF,1180,P,88.125,0,1,1,TIL 4
+VWF,1184,uncertain,88.185,0,1,1,TIL 4
+VWF,1190,P,88.78,0,1,1,TIL 4
+VWF,1204,uncertain,74.81,0,1,0,Unassigned
+VWF,1205,P,76.12,0,1,0,Unassigned
+VWF,1227,P,80.62,0,1,0,Unassigned
+VWF,1229,mixed,67.88,0,1,0,Unassigned
+VWF,1230,uncertain,75.75,0,1,0,Unassigned
+VWF,1231,B,75.88,0,1,0,Unassigned
+VWF,1236,uncertain,84.94,0,1,0,Unassigned
+VWF,1249,uncertain,29.42,0,0,0,Unassigned
+VWF,1250,uncertain,29.12,0,0,0,Unassigned
+VWF,1251,uncertain,32.62,0,0,0,Unassigned
+VWF,1263,uncertain,31.64,1,1,0,Unassigned
+VWF,1266,P,37.0,1,1,0,Unassigned
+VWF,1267,uncertain,39.88,1,1,0,Unassigned
+VWF,1268,P,50.28,1,1,0,Unassigned
+VWF,1269,uncertain,55.94,1,1,0,Unassigned
+VWF,1272,P,83.44,1,1,0,Unassigned
+VWF,1277,uncertain,94.38,1,1,1,A1
+VWF,1278,uncertain,95.62,1,1,1,A1
+VWF,1279,uncertain,97.06,1,1,1,A1
+VWF,1281,P,97.38,1,1,1,A1
+VWF,1282,P,96.75,1,1,1,A1
+VWF,1283,uncertain,95.12,1,1,1,A1
+VWF,1285,P,93.12,1,1,1,A1
+VWF,1288,P,92.25,1,1,1,A1
+VWF,1290,uncertain,91.94,1,1,1,A1
+VWF,1293,P,95.38,1,1,1,A1
+VWF,1296,uncertain,95.06,1,1,1,A1
+VWF,1298,B,93.75,1,1,1,A1
+VWF,1301,uncertain,95.12,1,1,1,A1
+VWF,1303,uncertain,93.56,1,1,1,A1
+VWF,1306,P,90.38,1,1,1,A1
+VWF,1307,P,90.38,1,1,1,A1
+VWF,1308,P,88.25,1,1,1,A1
+VWF,1309,P,88.56,1,1,1,A1
+VWF,1310,P,85.19,1,1,1,A1
+VWF,1312,uncertain,81.0,1,1,1,A1
+VWF,1314,P,90.88,1,1,1,A1
+VWF,1315,P,93.06,1,1,1,A1
+VWF,1316,P,94.88,1,1,1,A1
+VWF,1321,P,94.06,1,1,1,A1
+VWF,1322,uncertain,90.06,1,1,1,A1
+VWF,1323,uncertain,80.75,1,1,1,A1
+VWF,1324,P,83.88,1,1,1,A1
+VWF,1325,P,89.06,1,1,1,A1
+VWF,1334,mixed,78.88,1,1,1,A1
+VWF,1336,uncertain,78.44,1,1,1,A1
+VWF,1337,P,82.06,1,1,1,A1
+VWF,1338,uncertain,81.31,1,1,1,A1
+VWF,1339,uncertain,83.75,1,1,1,A1
+VWF,1340,P,89.31,1,1,1,A1
+VWF,1341,P,93.31,1,1,1,A1
+VWF,1342,uncertain,90.56,1,1,1,A1
+VWF,1343,uncertain,90.19,1,1,1,A1
+VWF,1346,uncertain,91.75,1,1,1,A1
+VWF,1350,uncertain,89.25,1,1,1,A1
+VWF,1356,uncertain,91.0,1,1,1,A1
+VWF,1359,P,89.25,1,1,1,A1
+VWF,1360,mixed,94.25,1,1,1,A1
+VWF,1361,P,94.5,1,1,1,A1
+VWF,1365,P,93.88,1,1,1,A1
+VWF,1368,uncertain,91.75,1,1,1,A1
+VWF,1369,P,92.56,1,1,1,A1
+VWF,1372,P,76.44,1,1,1,A1
+VWF,1374,P,83.75,1,1,1,A1
+VWF,1375,uncertain,82.19,1,1,1,A1
+VWF,1377,uncertain,87.19,1,1,1,A1
+VWF,1378,uncertain,91.94,1,1,1,A1
+VWF,1379,P,94.5,1,1,1,A1
+VWF,1380,B,95.44,1,1,1,A1
+VWF,1381,B,96.44,0,1,1,A1
+VWF,1384,uncertain,96.12,1,1,1,A1
+VWF,1387,P,90.0,1,1,1,A1
+VWF,1388,uncertain,85.69,1,1,1,A1
+VWF,1392,uncertain,72.94,1,1,1,A1
+VWF,1399,P,91.25,1,1,1,A1
+VWF,1401,uncertain,92.06,1,1,1,A1
+VWF,1402,uncertain,91.81,1,1,1,A1
+VWF,1404,uncertain,93.19,1,1,1,A1
+VWF,1413,uncertain,96.19,1,1,1,A1
+VWF,1414,uncertain,96.38,1,1,1,A1
+VWF,1415,P,95.25,1,1,1,A1
+VWF,1416,P,95.19,1,1,1,A1
+VWF,1417,P,90.94,1,1,1,A1
+VWF,1419,uncertain,90.69,1,1,1,A1
+VWF,1420,uncertain,88.81,1,1,1,A1
+VWF,1421,P,89.38,1,1,1,A1
+VWF,1422,uncertain,90.5,1,1,1,A1
+VWF,1425,P,92.62,1,1,1,A1
+VWF,1426,mixed,93.06,1,1,1,A1
+VWF,1435,B,92.44,1,1,1,A1
+VWF,1437,P,94.06,1,1,1,A1
+VWF,1439,uncertain,94.25,1,1,1,A1
+VWF,1442,uncertain,91.81,1,1,1,A1
+VWF,1444,uncertain,91.19,1,1,1,A1
+VWF,1451,uncertain,88.88,1,1,1,A1
+VWF,1454,uncertain,91.06,1,1,0,Unassigned
+VWF,1460,P,89.19,1,1,0,Unassigned
+VWF,1461,mixed,81.5,1,1,0,Unassigned
+VWF,1462,P,75.56,1,1,0,Unassigned
+VWF,1467,uncertain,39.94,1,1,0,Unassigned
+VWF,1471,uncertain,34.34,0,0,0,Unassigned
+VWF,1472,B,31.64,0,0,0,Unassigned
+VWF,1480,uncertain,38.53,0,0,0,Unassigned
+VWF,1486,uncertain,31.47,0,0,0,Unassigned
+VWF,1491,uncertain,32.91,0,1,0,Unassigned
+VWF,1498,uncertain,91.69,0,1,1,A2
+VWF,1499,P,92.88,0,1,1,A2
+VWF,1500,uncertain,95.19,0,1,1,A2
+VWF,1502,uncertain,96.62,0,1,1,A2
+VWF,1503,P,96.81,0,1,1,A2
+VWF,1506,P,94.81,0,1,1,A2
+VWF,1513,B,94.69,0,1,1,A2
+VWF,1517,mixed,95.38,0,1,1,A2
+VWF,1524,P,93.88,0,1,1,A2
+VWF,1526,B,91.94,0,1,1,A2
+VWF,1527,uncertain,90.69,0,1,1,A2
+VWF,1529,uncertain,87.88,0,1,1,A2
+VWF,1536,uncertain,92.62,0,1,1,A2
+VWF,1537,B,94.06,0,1,1,A2
+VWF,1541,uncertain,96.06,0,1,1,A2
+VWF,1542,P,96.12,0,1,1,A2
+VWF,1543,P,94.25,0,1,1,A2
+VWF,1546,P,94.12,0,1,1,A2
+VWF,1548,uncertain,92.81,0,1,1,A2
+VWF,1549,P,94.69,0,1,1,A2
+VWF,1556,P,90.31,0,1,1,A2
+VWF,1560,uncertain,91.62,0,1,1,A2
+VWF,1562,P,94.38,0,1,1,A2
+VWF,1564,P,93.88,0,1,1,A2
+VWF,1565,B,93.75,0,1,1,A2
+VWF,1569,uncertain,93.56,0,1,1,A2
+VWF,1573,P,88.5,0,1,1,A2
+VWF,1575,uncertain,91.88,0,1,1,A2
+VWF,1576,uncertain,92.44,0,1,1,A2
+VWF,1578,P,93.19,0,1,1,A2
+VWF,1579,P,89.94,0,1,1,A2
+VWF,1583,mixed,90.5,0,1,1,A2
+VWF,1584,P,93.25,0,1,1,A2
+VWF,1597,P,82.75,0,1,1,A2
+VWF,1604,uncertain,94.0,0,1,1,A2
+VWF,1607,P,96.38,0,1,1,A2
+VWF,1609,mixed,92.94,0,1,1,A2
+VWF,1612,uncertain,91.75,0,1,1,A2
+VWF,1614,uncertain,92.0,0,1,1,A2
+VWF,1625,uncertain,89.75,0,1,1,A2
+VWF,1628,P,95.81,0,1,1,A2
+VWF,1629,P,94.62,0,1,1,A2
+VWF,1631,mixed,89.06,0,1,1,A2
+VWF,1632,uncertain,87.81,0,1,1,A2
+VWF,1633,uncertain,90.56,0,1,1,A2
+VWF,1636,uncertain,87.69,0,1,1,A2
+VWF,1638,uncertain,88.38,0,1,1,A2
+VWF,1641,uncertain,83.62,0,1,1,A2
+VWF,1643,uncertain,81.69,0,1,1,A2
+VWF,1654,uncertain,93.88,0,1,1,A2
+VWF,1656,uncertain,92.88,0,1,1,A2
+VWF,1657,mixed,94.62,0,1,1,A2
+VWF,1670,uncertain,67.06,0,1,0,Unassigned
+VWF,1672,uncertain,44.97,0,1,0,Unassigned
+VWF,1677,uncertain,37.31,0,0,0,Unassigned
+VWF,1682,uncertain,34.31,0,0,0,Unassigned
+VWF,1684,uncertain,43.59,0,1,0,Unassigned
+VWF,1696,P,95.81,0,1,1,A3
+VWF,1699,P,90.38,0,1,1,A3
+VWF,1700,uncertain,87.0,0,1,1,A3
+VWF,1701,B,77.12,0,1,1,A3
+VWF,1712,uncertain,92.31,0,1,1,A3
+VWF,1716,P,90.0,0,1,1,A3
+VWF,1722,uncertain,83.0,0,1,1,A3
+VWF,1725,B,76.81,0,1,1,A3
+VWF,1726,uncertain,73.31,0,1,1,A3
+VWF,1729,uncertain,89.75,0,1,1,A3
+VWF,1731,mixed,93.44,0,1,1,A3
+VWF,1733,uncertain,94.44,0,1,1,A3
+VWF,1741,uncertain,88.06,0,1,1,A3
+VWF,1743,uncertain,90.56,0,1,1,A3
+VWF,1745,P,83.62,0,1,1,A3
+VWF,1749,uncertain,74.25,0,1,1,A3
+VWF,1760,P,89.94,0,1,1,A3
+VWF,1762,uncertain,85.88,0,1,1,A3
+VWF,1763,uncertain,87.62,0,1,1,A3
+VWF,1773,uncertain,92.69,0,1,1,A3
+VWF,1774,P,94.5,0,1,1,A3
+VWF,1775,uncertain,90.19,0,1,1,A3
+VWF,1780,uncertain,86.75,0,1,1,A3
+VWF,1790,uncertain,66.62,0,1,1,A3
+VWF,1794,P,82.19,0,1,1,A3
+VWF,1795,B,88.19,0,1,1,A3
+VWF,1797,uncertain,94.31,0,1,1,A3
+VWF,1803,uncertain,92.31,0,1,1,A3
+VWF,1809,uncertain,89.28,0,1,1,A3
+VWF,1810,uncertain,83.75,0,1,1,A3
+VWF,1815,uncertain,82.065,0,1,1,A3
+VWF,1816,uncertain,76.155,0,1,1,A3
+VWF,1818,uncertain,64.11,0,1,1,A3
+VWF,1820,uncertain,77.87,0,1,1,A3
+VWF,1824,P,94.0,0,1,1,A3
+VWF,1825,uncertain,93.56,0,1,1,A3
+VWF,1828,uncertain,88.72,0,1,1,A3
+VWF,1830,uncertain,89.595,0,1,1,A3
+VWF,1832,uncertain,91.435,0,1,1,A3
+VWF,1837,uncertain,89.565,0,1,1,A3
+VWF,1840,uncertain,85.19,0,1,1,A3
+VWF,1841,uncertain,77.095,0,1,1,A3
+VWF,1845,B,60.55,0,1,1,A3
+VWF,1858,uncertain,79.75,0,1,1,A3
+VWF,1866,uncertain,65.56,0,1,1,A3
+VWF,1867,uncertain,75.34,0,1,1,A3
+VWF,1889,uncertain,53.67,0,0,0,Unassigned
+VWF,1890,uncertain,55.58,0,0,0,Unassigned
+VWF,1891,uncertain,63.125,0,0,0,Unassigned
+VWF,1898,uncertain,69.595,0,0,0,Unassigned
+VWF,1907,uncertain,50.91,0,0,0,Unassigned
+VWF,1910,uncertain,64.36,0,0,0,Unassigned
+VWF,1916,uncertain,66.25,0,0,0,Unassigned
+VWF,1921,uncertain,65.285,0,0,0,Unassigned
+VWF,1922,uncertain,62.11,0,0,0,Unassigned
+VWF,1923,uncertain,65.155,0,0,0,Unassigned
+VWF,1927,uncertain,73.095,0,0,0,Unassigned
+VWF,1929,uncertain,64.595,0,0,0,Unassigned
+VWF,1931,P,67.565,0,0,0,Unassigned
+VWF,1933,uncertain,77.405,0,0,0,Unassigned
+VWF,1934,P,76.875,0,0,0,Unassigned
+VWF,1938,uncertain,67.785,0,0,0,Unassigned
+VWF,1939,uncertain,68.715,0,0,0,Unassigned
+VWF,1950,uncertain,90.28,0,0,1,D-type 4
+VWF,1951,P,87.84,0,0,1,D-type 4
+VWF,1956,uncertain,62.435,0,0,1,D-type 4
+VWF,1998,uncertain,61.05,0,0,1,D-type 4
+VWF,2006,uncertain,95.75,0,0,1,D-type 4
+VWF,2009,uncertain,89.31,0,0,1,D-type 4
+VWF,2035,B,80.44,0,0,1,D-type 4
+VWF,2038,uncertain,87.62,0,0,1,D-type 4
+VWF,2040,uncertain,90.0,0,0,1,D-type 4
+VWF,2041,uncertain,86.0,0,0,1,D-type 4
+VWF,2046,uncertain,84.19,0,0,1,D-type 4
+VWF,2055,uncertain,80.5,0,0,1,D-type 4
+VWF,2061,uncertain,92.88,0,0,1,D-type 4
+VWF,2063,B,88.0,0,0,1,D-type 4
+VWF,2066,uncertain,83.38,0,0,1,D-type 4
+VWF,2081,B,80.94,0,0,1,D-type 4
+VWF,2083,uncertain,91.38,0,0,1,D-type 4
+VWF,2096,uncertain,89.44,0,0,1,D-type 4
+VWF,2104,uncertain,85.38,0,0,1,D-type 4
+VWF,2105,uncertain,81.12,0,0,1,D-type 4
+VWF,2118,uncertain,69.62,0,0,1,D-type 4
+VWF,2120,uncertain,59.28,0,0,1,D-type 4
+VWF,2126,uncertain,57.31,0,0,0,Unassigned
+VWF,2135,uncertain,69.19,0,0,0,Unassigned
+VWF,2138,uncertain,85.56,0,0,0,Unassigned
+VWF,2141,uncertain,90.88,0,0,0,Unassigned
+VWF,2142,uncertain,90.12,0,0,0,Unassigned
+VWF,2145,uncertain,90.5,0,0,0,Unassigned
+VWF,2149,uncertain,91.38,0,0,0,Unassigned
+VWF,2150,uncertain,91.25,0,0,0,Unassigned
+VWF,2152,uncertain,85.44,0,0,0,Unassigned
+VWF,2155,uncertain,79.12,0,0,0,Unassigned
+VWF,2160,uncertain,85.81,0,0,0,Unassigned
+VWF,2163,P,84.94,0,0,0,Unassigned
+VWF,2174,uncertain,87.75,0,0,0,Unassigned
+VWF,2178,mixed,87.88,0,0,0,Unassigned
+VWF,2179,P,82.62,0,0,0,Unassigned
+VWF,2180,uncertain,86.75,0,0,0,Unassigned
+VWF,2181,uncertain,90.12,0,0,0,Unassigned
+VWF,2183,uncertain,79.62,0,0,0,Unassigned
+VWF,2184,P,89.0,0,0,0,Unassigned
+VWF,2185,mixed,88.0,0,0,0,Unassigned
+VWF,2204,uncertain,83.28,0,0,0,Unassigned
+VWF,2212,P,87.53,0,0,0,Unassigned
+VWF,2225,uncertain,49.345,0,0,0,Unassigned
+VWF,2226,uncertain,51.675,0,0,0,Unassigned
+VWF,2235,uncertain,88.75,0,0,0,Unassigned
+VWF,2248,P,86.845,0,0,0,Unassigned
+VWF,2254,uncertain,75.94,0,0,0,Unassigned
+VWF,2255,uncertain,73.53,0,0,1,C-type 1
+VWF,2256,uncertain,77.16,0,0,1,C-type 1
+VWF,2273,uncertain,79.715,0,0,1,C-type 1
+VWF,2283,P,85.28,0,0,1,C-type 1
+VWF,2287,uncertain,72.155,0,0,1,C-type 1
+VWF,2297,uncertain,68.25,0,0,1,C-type 1
+VWF,2299,uncertain,60.765,0,0,1,C-type 1
+VWF,2303,uncertain,79.155,0,0,1,C-type 1
+VWF,2304,P,78.875,0,0,1,C-type 1
+VWF,2307,uncertain,75.655,0,0,1,C-type 1
+VWF,2308,uncertain,80.28,0,0,1,C-type 1
+VWF,2311,uncertain,78.155,0,0,1,C-type 1
+VWF,2313,uncertain,70.22,0,0,1,C-type 1
+VWF,2322,uncertain,71.31,0,0,1,C-type 1
+VWF,2325,P,82.78,0,0,1,C-type 1
+VWF,2336,uncertain,69.0,0,0,0,Unassigned
+VWF,2342,uncertain,62.56,0,0,0,Unassigned
+VWF,2353,mixed,70.81,0,0,0,Unassigned
+VWF,2361,uncertain,70.595,0,0,0,Unassigned
+VWF,2362,mixed,72.47,0,0,0,Unassigned
+VWF,2369,uncertain,56.89,0,0,0,Unassigned
+VWF,2372,uncertain,61.81,0,0,0,Unassigned
+VWF,2379,uncertain,75.75,0,0,0,Unassigned
+VWF,2380,uncertain,74.31,0,0,0,Unassigned
+VWF,2382,uncertain,70.06,0,0,0,Unassigned
+VWF,2384,uncertain,64.095,0,0,0,Unassigned
+VWF,2392,uncertain,70.78,0,0,0,Unassigned
+VWF,2394,uncertain,73.47,0,0,0,Unassigned
+VWF,2395,uncertain,72.125,0,0,0,Unassigned
+VWF,2401,uncertain,61.44,0,0,0,Unassigned
+VWF,2404,uncertain,72.5,0,0,0,Unassigned
+VWF,2407,uncertain,78.81,0,0,0,Unassigned
+VWF,2413,uncertain,67.56,0,0,0,Unassigned
+VWF,2428,uncertain,80.44,0,0,0,Unassigned
+VWF,2431,P,83.56,0,0,1,C-type 2
+VWF,2434,uncertain,76.94,0,0,1,C-type 2
+VWF,2441,uncertain,81.62,0,0,1,C-type 2
+VWF,2451,P,87.12,0,0,1,C-type 2
+VWF,2454,uncertain,85.94,0,0,1,C-type 2
+VWF,2464,P,86.69,0,0,1,C-type 2
+VWF,2465,P,84.44,0,0,1,C-type 2
+VWF,2469,uncertain,79.19,0,0,1,C-type 2
+VWF,2477,uncertain,78.25,0,0,1,C-type 2
+VWF,2478,uncertain,80.62,0,0,1,C-type 2
+VWF,2483,uncertain,82.12,0,0,1,C-type 2
+VWF,2484,P,75.56,0,0,1,C-type 2
+VWF,2486,B,67.56,0,0,1,C-type 2
+VWF,2497,uncertain,80.0,0,1,0,Unassigned
+VWF,2498,P,84.25,0,1,0,Unassigned
+VWF,2507,uncertain,55.59,0,1,0,Unassigned
+VWF,2509,uncertain,53.72,0,1,0,Unassigned
+VWF,2514,uncertain,82.75,0,1,0,Unassigned
+VWF,2518,uncertain,81.75,0,1,0,Unassigned
+VWF,2520,P,84.94,0,1,0,Unassigned
+VWF,2522,uncertain,77.06,0,1,0,Unassigned
+VWF,2527,P,70.31,0,1,0,Unassigned
+VWF,2531,uncertain,84.56,0,1,0,Unassigned
+VWF,2533,uncertain,87.75,0,1,0,Unassigned
+VWF,2535,uncertain,82.19,0,1,0,Unassigned
+VWF,2539,uncertain,75.25,0,1,0,Unassigned
+VWF,2540,uncertain,82.81,0,1,0,Unassigned
+VWF,2542,mixed,84.25,0,1,0,Unassigned
+VWF,2561,B,74.62,0,1,0,Unassigned
+VWF,2569,uncertain,63.38,0,1,0,Unassigned
+VWF,2571,uncertain,72.5,0,1,0,Unassigned
+VWF,2575,uncertain,81.38,0,1,0,Unassigned
+VWF,2578,P,69.44,0,0,0,Unassigned
+VWF,2587,uncertain,66.56,0,0,1,C-type 3
+VWF,2592,B,76.44,0,0,1,C-type 3
+VWF,2604,uncertain,83.905,0,0,1,C-type 3
+VWF,2617,uncertain,76.0,0,0,1,C-type 3
+VWF,2647,B,75.155,0,1,0,Unassigned
+VWF,2657,uncertain,77.97,0,1,0,Unassigned
+VWF,2663,P,81.595,0,1,0,Unassigned
+VWF,2666,B,81.655,0,1,0,Unassigned
+VWF,2670,uncertain,74.185,0,1,0,Unassigned
+VWF,2671,P,75.5,0,1,0,Unassigned
+VWF,2676,P,86.19,0,1,0,Unassigned
+VWF,2679,uncertain,70.47,0,1,0,Unassigned
+VWF,2682,uncertain,68.25,0,1,0,Unassigned
+VWF,2695,uncertain,67.875,0,1,0,Unassigned
+VWF,2696,uncertain,75.405,0,1,0,Unassigned
+VWF,2705,B,63.075,0,1,0,Unassigned
+VWF,2710,uncertain,78.12,0,1,0,Unassigned
+VWF,2715,uncertain,77.125,0,1,0,Unassigned
+VWF,2719,uncertain,76.185,0,1,0,Unassigned
+VWF,2722,uncertain,55.69,0,1,0,Unassigned
+VWF,2724,uncertain,61.315,0,1,1,CTCK
+VWF,2732,uncertain,72.0,0,1,1,CTCK
+VWF,2737,uncertain,81.655,0,1,1,CTCK
+VWF,2739,uncertain,87.25,0,1,1,CTCK
+VWF,2743,uncertain,82.655,0,1,1,CTCK
+VWF,2758,B,72.625,0,1,1,CTCK
+VWF,2759,uncertain,72.685,0,1,1,CTCK
+VWF,2762,uncertain,74.345,0,1,1,CTCK
+VWF,2769,uncertain,74.94,0,1,1,CTCK
+VWF,2773,P,71.065,0,1,1,CTCK
+VWF,2775,uncertain,72.47,0,1,1,CTCK
+VWF,2776,uncertain,75.095,0,1,1,CTCK
+VWF,2778,uncertain,77.375,0,1,1,CTCK
+VWF,2779,uncertain,80.5,0,1,1,CTCK
+VWF,2782,uncertain,83.25,0,1,1,CTCK
+VWF,2789,uncertain,85.28,0,1,1,CTCK
+VWF,2793,uncertain,85.72,0,1,1,CTCK
+VWF,2801,uncertain,84.38,0,1,1,CTCK
+VWF,2806,uncertain,83.62,0,1,1,CTCK

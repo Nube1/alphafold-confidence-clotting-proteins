@@ -1,0 +1,6 @@
+quantity,protein,estimate,low,high,valid
+archive-wide G (30-residue blocks),FVIII,56.287906,52.929931,59.152564,5000
+archive-wide G (30-residue blocks),FIX,45.508955,30.275746,56.985830,4953
+archive-wide G (30-residue blocks),VWF,13.693716,9.295969,19.146856,5000
+Spearman pLDDT-lDDT (30-residue blocks),FVIII,0.597388,0.504825,0.671445,2000
+Spearman pLDDT-lDDT (30-residue blocks),FIX,0.639026,0.498022,0.758656,2000

@@ -1,0 +1,284 @@
+{
+ "accession": "P00740",
+ "entryAudit": {
+  "firstPublicDate": "1986-07-21",
+  "lastAnnotationUpdateDate": "2026-11-04",
+  "lastSequenceUpdateDate": "2005-06-07",
+  "entryVersion": 290,
+  "sequenceVersion": 2
+ },
+ "sequence": "MQRVNMIMAESPGLITICLLGYLLSAECTVFLDHENANKILNRPKRYNSGKLEEFVQGNLERECMEEKCSFEEAREVFENTERTTEFWKQYVDGDQCESNPCLNGGSCKDDINSYECWCPFGFEGKNCELDVTCNIKNGRCEQFCKNSADNKVVCSCTEGYRLAENQKSCEPAVPFPCGRVSVSQTSKLTRAETVFPDVDYVNSTEAETILDNITQSTQSFNDFTRVVGGEDAKPGQFPWQVVLNGKVDAFCGGSIVNEKWIVTAAHCVETGVKITVVAGEHNIEETEHTEQKRNVIRIIPHHNYNAAINKYNHDIALLELDEPLVLNSYVTPICIADKEYTNIFLKFGSGYVSGWGRVFHKGRSALVLQYLRVPLVDRATCLRSTKFTIYNNMFCAGFHEGGRDSCQGDSGGPHVTEVEGTSFLTGIISWGEECAMKGKYGIYTKVSRYVNWIKEKTKLT",
+ "features": [
+  {
+   "type": "Signal",
+   "location": {
+    "start": {
+     "value": 1,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 28,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255"
+    }
+   ]
+  },
+  {
+   "type": "Propeptide",
+   "location": {
+    "start": {
+     "value": 29,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 46,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "2592373"
+    }
+   ],
+   "featureId": "PRO_0000027755"
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 47,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 461,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Coagulation factor IX",
+   "featureId": "PRO_0000027756"
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 47,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 191,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Coagulation factor IXa light chain",
+   "featureId": "PRO_0000027757"
+  },
+  {
+   "type": "Propeptide",
+   "location": {
+    "start": {
+     "value": 192,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 226,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Activation peptide",
+   "featureId": "PRO_0000027758"
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 227,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 461,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Coagulation factor IXa heavy chain",
+   "featureId": "PRO_0000027759"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 47,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 92,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Gla",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00463"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 93,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 129,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "EGF-like 1; calcium-binding",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00076"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 130,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 171,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "EGF-like 2",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00076"
+    }
+   ]
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 227,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 459,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Peptidase S1",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00274"
+    }
+   ]
+  },
+  {
+   "type": "Site",
+   "location": {
+    "start": {
+     "value": 191,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 192,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Cleavage; by factor XIa"
+  },
+  {
+   "type": "Site",
+   "location": {
+    "start": {
+     "value": 226,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 227,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Cleavage; by factor XIa"
+  }
+ ],
+ "pdb": [
+  "1CFH",
+  "1CFI",
+  "1EDM",
+  "1IXA",
+  "1MGX",
+  "1NL0",
+  "1RFN",
+  "2WPH",
+  "2WPI",
+  "2WPJ",
+  "2WPK",
+  "2WPL",
+  "2WPM",
+  "3KCG",
+  "3LC3",
+  "3LC5",
+  "4WM0",
+  "4WMA",
+  "4WMB",
+  "4WMI",
+  "4WMK",
+  "4WN2",
+  "4WNH",
+  "4YZU",
+  "4Z0K",
+  "4ZAE",
+  "5EGM",
+  "5F84",
+  "5F85",
+  "5F86",
+  "5JB8",
+  "5JB9",
+  "5JBA",
+  "5JBB",
+  "5JBC",
+  "5TNO",
+  "5TNT",
+  "5VYG",
+  "6MV4",
+  "6RFK",
+  "6X5J",
+  "6X5L",
+  "6X5P",
+  "7AHV",
+  "8EPC",
+  "8EPH",
+  "8EPK",
+  "8OL9",
+  "9BVK",
+  "9BVR",
+  "9L21",
+  "9L25",
+  "9L6Q",
+  "9L6R",
+  "9WF3",
+  "9WFN"
+ ]
+}

@@ -1,0 +1,13 @@
+protein,set,P,B,auc,low,high
+FVIII,all sites,234,31,0.895368,0.818162,0.957127
+FVIII,inside primary entry,226,9,0.702311,0.518178,0.865794
+FVIII,outside primary entry,8,22,0.707386,0.494318,0.886364
+FVIII,inside folded domain,220,8,0.684375,0.493466,0.853700
+FIX,all sites,106,19,0.651936,0.467968,0.823734
+FIX,inside primary entry,69,9,0.398551,0.161031,0.659420
+FIX,outside primary entry,37,10,0.854054,0.716149,0.962162
+FIX,inside folded domain,92,8,0.353261,0.114113,0.629093
+VWF,all sites,130,43,0.633900,0.535508,0.727728
+VWF,inside primary entry,39,3,0.247863,0.051282,0.461538
+VWF,outside primary entry,91,40,0.644093,0.537909,0.742040
+VWF,inside folded domain,94,30,0.645390,0.518426,0.760106
