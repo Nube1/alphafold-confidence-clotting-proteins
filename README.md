@@ -195,6 +195,6 @@ above, which stay under their own terms.
 
 [`CITATION.cff`](CITATION.cff) gives the citation record. The work is by Ronald
 R. Mahomane and Johnny Mahlangu, Faculty of Health Sciences, University of the
-Witwatersrand, Johannesburg. The manuscript has not yet been submitted, so a DOI
-for an archived release is not in the record yet. `CHANGELOG.md` lists what
-changed between versions of the analysis.
+Witwatersrand, Johannesburg. Each version of the analysis is tagged in this
+repository, and the manuscript cites the tag it was built from. `CHANGELOG.md`
+lists what changed between versions.
