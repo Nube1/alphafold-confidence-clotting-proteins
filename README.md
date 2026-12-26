@@ -177,6 +177,8 @@ Code is released under the MIT Licence (`LICENSE`). The result tables and figure
 are released under CC BY 4.0. Neither licence covers the source records listed
 above, which stay under their own terms.
 
-[`CITATION.cff`](CITATION.cff) gives the citation record. The manuscript has not
-yet been submitted, so author names and a DOI for an archived release are not in
-it yet. `CHANGELOG.md` lists what changed between versions of the analysis.
+[`CITATION.cff`](CITATION.cff) gives the citation record. The work is by Ronald
+R. Mahomane and Johnny Mahlangu, Faculty of Health Sciences, University of the
+Witwatersrand, Johannesburg. The manuscript has not yet been submitted, so a DOI
+for an archived release is not in the record yet. `CHANGELOG.md` lists what
+changed between versions of the analysis.
