@@ -50,6 +50,18 @@ lie (composition) and a part that arises within regions.
   the region, with a range that includes zero (−0.008 to 0.036).
 - In the FVIII heavy chain, 54 of 693 residues hold 87% of the squared coordinate
   deviation from the crystal structure 2R7E, and 46 of the 54 have pLDDT below 50.
+- Burial and packing density computed from the models agree with crystal
+  structures where pLDDT is 70 or more, about as well as two crystal structures
+  agree with each other. Below pLDDT 50 they do not agree at all in FVIII.
+
+<p align="center">
+  <img src="analysis/Figure_S1.png" width="620"
+       alt="Two panels, factor VIII and factor IX. Spearman correlation between burial or packing density computed from the AlphaFold model and from a crystal structure, in four bands of pLDDT, with 95% ranges. In factor VIII the correlation is near zero below pLDDT 50 and reaches the level at which two crystal structures agree at pLDDT 90 and above. In factor IX it is above 0.9 in every band that has enough residues.">
+</p>
+
+Supplementary Figure S1 of the manuscript. Points are the agreement between the
+model and a crystal structure in each band of pLDDT. The dashed line is the
+agreement between two crystal structures of the same protein.
 
 Benign sites are few and only three proteins were studied, so the results are
 descriptive. A reference pLDDT is the same for every substitution at a position.
@@ -66,8 +78,8 @@ python verify.py      # reruns everything in a temporary copy and compares with 
 python run_all.py     # reruns in analysis/ and overwrites the tables and figures
 ```
 
-`verify.py` takes about two minutes and prints one line per table. It ends with
-`26 of 26 tables reproduced` when every regenerated number agrees with the kept
+`verify.py` takes about three minutes and prints one line per table. It ends with
+`28 of 28 tables reproduced` when every regenerated number agrees with the kept
 one. The same check runs on each push (`.github/workflows/verify.yml`).
 
 The scripts run in this order from inside `analysis/`:
@@ -79,7 +91,8 @@ The scripts run in this order from inside `analysis/`:
 | 3 | `extended.py` | archive-wide coverage, domains, decomposition, lDDT, label rules, AUC |
 | 4 | `model_selection.py` | Bayesian comparison of four models of the label |
 | 5 | `review_extras.py` | review status, FVIII regions, outlier segments, VWF fragments |
-| 6 | `figures.py` | Figures 1 to 4 (PNG, 400 dpi) |
+| 6 | `burial.py` | burial and packing density from the models against crystal structures |
+| 7 | `figures.py` | Figures 1 to 4 and Supplementary Figure S1 (PNG, 400 dpi) |
 
 Two scripts need network access and are not part of the run:
 `fetch_coverage.py` rebuilds `pdb_observed.csv` from the RCSB PDB REST API, and
@@ -114,11 +127,13 @@ All files are in `analysis/`.
 | Table S10 | `outlier_segments.csv` |
 | Table S11 | `fviii_domains_sites.csv` |
 | Table S12 | `review_status.csv` |
+| Table S13 | `burial_agreement.csv`, `burial_confidence.csv` |
 | Section 2.7, prior sensitivity | `prior_sensitivity.csv` |
 | Figure 1 | `confidence.csv`, `sites.csv`, `pdb_observed.csv`, `domains.csv` |
 | Figure 2 | `outliers.csv`, `confidence_bins.csv` |
 | Figure 3 | `sites.csv`, `decomposition.csv` |
 | Figure 4 | `prequential.csv` |
+| Figure S1 | `burial_agreement.csv` |
 
 `sites.csv` lists every annotated position. `outliers.csv` lists the distance of
 each FVIII heavy-chain residue from 2R7E. `summary.csv`, `strata.csv`,

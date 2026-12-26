@@ -1,5 +1,17 @@
 # Changes to the analysis
 
+## Version 1.1.0, 26 December 2026
+
+- **Burial and packing density (Section 3.2, Table S13, Figure S1).** `burial.py`
+  computes relative solvent accessibility and packing density from the FVIII and
+  FIX reference models and from two crystal structures of each protein, and
+  compares them by band of pLDDT. At pLDDT of 70 or more the model agrees with a
+  crystal structure about as well as two crystal structures agree with each
+  other. Below pLDDT 50 there is no agreement in FVIII. It writes
+  `burial_agreement.csv` and `burial_confidence.csv`, and `figures.py` draws
+  Supplementary Figure S1 from the first.
+- No other table or figure changes.
+
 ## Version 1.0.0, 26 December 2026
 
 Changes made while preparing the archive for release. None of them alters a number

@@ -1,4 +1,5 @@
-"""Figures 1-4. Run after analyse.py, study.py, extended.py and model_selection.py. Needs matplotlib."""
+"""Figures 1-4 and Supplementary Figure S1. Run after analyse.py, study.py, extended.py, model_selection.py
+and burial.py. Needs matplotlib."""
 import csv,numpy as np,matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -98,6 +99,34 @@ def figure4():
     h,l=axs[0].get_legend_handles_labels(); fig.legend(h,l,loc='lower center',ncol=4,handlelength=2.4,bbox_to_anchor=(.53,-.01))
     return fig
 FIG['Figure_4']=figure4
+
+def figure_s1():
+    """Burial and packing density from the reference models against crystal structures (burial.py)."""
+    from matplotlib.lines import Line2D
+    from matplotlib.patches import Patch
+    q=read('burial_agreement'); order=['0-50','50-70','70-90','90-100']; lab=['<50','50–70','70–90','≥90']
+    fig,axs=plt.subplots(1,2,figsize=(7.0,3.0),sharey=True); fig.subplots_adjust(left=.10,right=.99,top=.90,bottom=.27,wspace=.07)
+    for ax,(n,x1,x2),l in zip(axs,(('FVIII','2R7E','3CDZ'),('FIX','1RFN','3LC3')),'ab'):
+        ref=[r for r in q if r['comparison']==f'{x1} / {x2}'][0]
+        ax.axhspan(float(ref['rsa_low']),float(ref['rsa_high']),color='#DDDDDD',lw=0,zorder=0); ax.axhline(float(ref['spearman_rsa']),color=G1,lw=.9,ls=(0,(4,3)),zorder=1)
+        ax.text(-.52,float(ref['rsa_low'])-.03,f'{x1} and {x2}',fontsize=7,color=G1,va='top'); ax.axhline(0,color='#BBBBBB',lw=.6,ls=':',zorder=0)
+        for j,b in enumerate(order):
+            r=[t for t in q if t['comparison']==f'AF {n} / {x1}' and t['band']==b]
+            if not r: ax.text(j,.5,'fewer than\n20 residues\nin the crystal',ha='center',va='center',fontsize=7,color=G1); continue
+            r=r[0]
+            for dx,k,mk,fc in ((-.12,'rsa','o',INK),(.12,'packing','s','white')):
+                ax.plot([j+dx,j+dx],[float(r[k+'_low']),float(r[k+'_high'])],color=INK,lw=1.0,zorder=2)
+                ax.plot([j+dx],[float(r['spearman_'+k])],mk,ms=5,mfc=fc,mec=INK,mew=1.0,zorder=3)
+            ax.text(j,-.40,f"n = {r['N']}",ha='center',va='center',fontsize=7,color=G1)
+        ax.set_xticks(range(4)); ax.set_xticklabels(lab); ax.set_xlim(-.6,3.6); ax.set_ylim(-.48,1.02); ax.set_title(f'{NAME[n]}: model against {x1}')
+        letter(ax,l,-.06 if l=='b' else -.13)
+    axs[0].set_ylabel('Spearman correlation,\nmodel against crystal'); fig.supxlabel('pLDDT band',fontsize=9,y=.135)
+    fig.legend(handles=[Line2D([],[],marker='o',ls='',ms=5,mfc=INK,mec=INK,label='Burial (relative solvent accessibility)'),
+                        Line2D([],[],marker='s',ls='',ms=5,mfc='white',mec=INK,mew=1.0,label='Packing density'),
+                        Line2D([],[],color=G1,lw=.9,ls=(0,(4,3)),label='Two crystal structures, burial'),Patch(color='#DDDDDD',label='95% range')],
+               loc='lower center',ncol=4,bbox_to_anchor=(.545,0),fontsize=7.5,handletextpad=.5,columnspacing=1.4)
+    return fig
+FIG['Figure_S1']=figure_s1
 
 if __name__=='__main__':
     for k,f in FIG.items(): g=f(); g.savefig(k+'.png'); plt.close(g)

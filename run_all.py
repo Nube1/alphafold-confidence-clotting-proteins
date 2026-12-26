@@ -1,4 +1,4 @@
-"""Run the whole analysis in order. Works offline; takes about two minutes.
+"""Run the whole analysis in order. Works offline; takes about three minutes.
 
     python run_all.py            rerun in analysis/ and overwrite the tables and figures there
     python run_all.py --no-figures
@@ -7,7 +7,7 @@ Each script reads and writes files in the analysis folder, so it is run from the
 """
 import pathlib, subprocess, sys, time
 
-STEPS = ['analyse.py', 'study.py', 'extended.py', 'model_selection.py', 'review_extras.py', 'figures.py']
+STEPS = ['analyse.py', 'study.py', 'extended.py', 'model_selection.py', 'review_extras.py', 'burial.py', 'figures.py']
 
 
 def run(folder, figures=True, quiet=False):
