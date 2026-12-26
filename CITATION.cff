@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these result tables, please cite both the software record and the article."
+title: "Experimental coverage and the interpretation of AlphaFold confidence in human clotting proteins: analysis code, source records and result tables"
+abstract: >-
+  Analysis code, cached source records and aggregate result tables for a study of
+  how much of the difference in AlphaFold confidence between pathogenic and benign
+  annotated sites in factor VIII, factor IX and von Willebrand factor reflects where
+  those sites lie, with a comparison of model-derived burial and packing density
+  against crystal structures.
+type: software
+authors:
+  - name: "Authors withheld until the manuscript is submitted"   # replace with named authors on submission
+version: 1.1.0
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/Nube1/alphafold-confidence-clotting-proteins"
+keywords:
+  - AlphaFold
+  - pLDDT
+  - factor VIII
+  - factor IX
+  - von Willebrand factor
+  - structural coverage
+  - ClinVar
+# doi: "10.5281/zenodo.XXXXXXX"      # add when the release is archived
