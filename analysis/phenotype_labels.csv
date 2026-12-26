@@ -1,10 +1,13 @@
 protein,rule,P,B,mixed,dropped_variants,dropped_P_or_B,gap,composition_primary,composition_domain,percent_composition_primary
 FVIII,main,234,31,9,0,0,43.593569,35.604647,36.409102,81.674081
 FVIII,restricted,229,31,9,13,13,43.452407,35.530594,36.313407,81.768987
+FVIII,gene terms dropped,227,31,8,17,17,43.406025,35.504198,37.901177,81.795553
 FVIII,phenotype only,214,0,0,222,77,,,,
 FIX,main,106,19,13,0,0,19.234255,4.398455,13.490620,22.867820
 FIX,restricted,106,19,13,0,0,19.234255,4.398455,13.490620,22.867820
+FIX,gene terms dropped,103,19,13,3,3,19.071058,4.141050,13.355132,21.713795
 FIX,phenotype only,107,0,0,85,43,,,,
 VWF,main,130,43,23,0,0,4.636632,1.606531,0.293102,34.648650
 VWF,restricted,128,43,23,3,3,4.549670,1.655069,0.242645,36.377780
+VWF,gene terms dropped,126,43,22,6,6,4.482249,1.637346,0.191068,36.529567
 VWF,phenotype only,126,0,0,534,77,,,,

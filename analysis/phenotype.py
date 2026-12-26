@@ -11,9 +11,11 @@ Three questions are answered here.
    von Willebrand disease, and the factor-deficiency, X-linked thrombophilia and warfarin-sensitivity
    terms that name the same gene), or when the submission records no disease term at all. Variants
    whose only indications are unrelated, such as somatic tumour terms or a disorder of another gene,
-   are dropped. A stricter rule that demands a positive haemophilia or von Willebrand term is also
-   reported: it removes every benign site, because benign assertions in this resource are almost
-   always submitted without a disease term.
+   are dropped, as are uninformative terms such as "Inborn genetic diseases" and "Not Reported".
+   Two further rules are reported. One also drops the gene-level terms "F8-related disorder",
+   "F9-related disorder" and "VWF-related disorder", which name the right gene but no phenotype.
+   The other demands a positive haemophilia or von Willebrand term: it removes every benign site,
+   because benign assertions in this resource are almost always submitted without a disease term.
 
 2. How wide the two components of the decomposition are when the resampling preserves the clustering
    of annotated sites along the sequence. Ranges in Table 6 resample P and B sites independently.
@@ -76,6 +78,8 @@ def label_sites(rows, rule, code):
         hit = any(re.search(own, n, re.I) for n in names)
         if rule == 'restricted':
             keep = not names or hit or any(re.search(gene, n, re.I) for n in names)
+        elif rule == 'gene terms dropped':
+            keep = not names or hit
         elif rule == 'phenotype only':
             keep = hit
         else:
@@ -163,7 +167,7 @@ lab = [['protein', 'rule', 'P', 'B', 'mixed', 'dropped_variants', 'dropped_P_or_
 sites = [['protein', 'position', 'category', 'pLDDT', 'rule', 'indications']]
 for name, code, _ in PRO:
     d = DATA[name]
-    for rule in ('main', 'restricted', 'phenotype only'):
+    for rule in ('main', 'restricted', 'gene terms dropped', 'phenotype only'):
         P, B, mixed, dropped = label_sites(d['var'], rule, code)
         nd = sum(dropped.values()); nl = sum(v for k, v in dropped.items() if k in ('P', 'B'))
         if len(P) and len(B):
