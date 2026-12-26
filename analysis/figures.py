@@ -13,12 +13,19 @@ conf,sites,cov,dom=read('confidence'),read('sites'),read('pdb_observed'),read('d
 def spans(m):
     d=np.diff(np.r_[0,m.astype(int),0]); return list(zip(np.flatnonzero(d==1)+1,np.flatnonzero(d==-1)))
 def letter(ax,l,dx=-.12,dy=1.04): ax.text(dx,dy,l,transform=ax.transAxes,fontsize=10,fontweight='bold',va='bottom')
-SHORT={'Signal':'','a1 linker':'a1','a2 linker':'a2','Propeptide':'Pro','Activation peptide':'AP','Peptidase S1':'Peptidase','Unassigned':''}
+SHORT={'Signal':'S','a1 linker':'a1','a2 linker':'a2','Propeptide':'Pro','Activation peptide':'AP','Peptidase S1':'Peptidase','Unassigned':''}
 def figure1():
     fig,axs=plt.subplots(3,1,figsize=(7.0,7.9)); fig.subplots_adjust(left=.115,right=.985,top=.975,bottom=.06,hspace=.34)
     for ax,n,l in zip(axs,NAME,'abc'):
         r=[q for q in conf if q['protein']==n]; x=np.arange(1,len(r)+1); s=np.array([float(q['score']) for q in r]); N=len(x)
-        if n=='VWF': ax.fill_between(x,[float(q['min']) for q in r],[float(q['max']) for q in r],color='#C9D3DC',lw=0)
+        if n=='VWF':
+            ax.fill_between(x,[float(q['min']) for q in r],[float(q['max']) for q in r],color='#C9D3DC',lw=0)
+            k=np.array([int(q['models']) for q in r])
+            for lo,hi,sh in ((1,2,'#F0F0F0'),(3,5,'#C9D3DC'),(6,7,'#8FA3B5')):
+                m=(k>=lo)&(k<=hi)
+                for a,b in spans(m): ax.add_patch(Rectangle((a-.5,-6.5),b-a+1,5,fc=sh,ec='#6E7780',lw=.3))
+            for xx,t in ((.02,'1–2'),(.20,'3–5'),(.47,'6–7'),(.80,'3–5')):
+                ax.text(xx*N,-4,t,fontsize=5.5,ha='center',va='center',color='#2B3A47')
         ax.axhline(70,color='#BBBBBB',lw=.6,ls=(0,(4,3)),zorder=0); ax.plot(x,s,color=INK,lw=.7)
         prim=np.array([q['experimental_match']=='1' for q in r]); M=np.zeros(N,bool)
         for c in cov:
@@ -36,24 +43,32 @@ def figure1():
             w=(b-a)/N
             if t and (w>.028 or t in('C','CK')): ax.text((a+b)/2,109.3,t,ha='center',va='center',fontsize=7,bbox=None if f else dict(fc='white',ec='none',pad=.6))
         ax.set_ylim(-53,117); ax.set_xlim(-N*.004,N*1.004); ax.spines['left'].set_bounds(0,100)
-        ax.set_yticks([0,50,70,90,-13,-24,-36,-47]); ax.set_yticklabels(['0','50','70','90','Primary entry','Any PDB entry','P sites','B sites'])
-        for t,c in zip(ax.get_yticklabels()[4:],(G1,'#666666',PC,BC)): t.set_color(c)
+        ticks=[0,50,70,90,-13,-24,-36,-47]; names=['0','50','70','90','Primary entry','Any PDB entry','P sites','B sites']
+        if n=='VWF': ticks.insert(4,-4); names.insert(4,'Fragments')
+        ax.set_yticks(ticks); ax.set_yticklabels(names)
+        for t,c in zip(ax.get_yticklabels()[4:],(('#6E7780',G1,'#666666',PC,BC) if n=='VWF' else (G1,'#666666',PC,BC))): t.set_color(c)
         ax.tick_params(axis='y',length=2); ax.set_title(f'{NAME[n]} ({N:,} residues)',pad=5); letter(ax,l,-.12,1.02)
         ax.set_ylabel('pLDDT',y=.62,labelpad=-6)
-    axs[-1].set_xlabel('Position in the UniProt reference sequence')
+    axs[-1].set_xlabel('Position in the UniProt precursor sequence, numbered from the initiator methionine')
     return fig
 def figure2():
-    fig,(a,b,c)=plt.subplots(1,3,figsize=(7.0,2.75),gridspec_kw=dict(width_ratios=[1.5,1,1])); fig.subplots_adjust(left=.07,right=.99,top=.86,bottom=.19,wspace=.42)
+    fig,(a,b,c)=plt.subplots(1,3,figsize=(7.0,2.95),gridspec_kw=dict(width_ratios=[1.5,1,1])); fig.subplots_adjust(left=.07,right=.965,top=.86,bottom=.27,wspace=.45)
     o=read('outliers'); p=np.array([int(q['position']) for q in o]); d=np.array([float(q['distance']) for q in o]); s=np.array([float(q['pLDDT']) for q in o])
     lo=s<50; a.plot(p[~lo],d[~lo],'o',ms=2.2,color=G2,mew=0,label='pLDDT 50 or higher'); a.plot(p[lo],d[lo],'^',ms=3.4,color=PC,mew=0,label='pLDDT below 50')
     a.axhline(10,color='#888888',lw=.6,ls=(0,(4,3))); a.set_ylim(-1,max(d)*1.30); a.set_xlabel('FVIII heavy-chain position'); a.set_ylabel('Distance to 2R7E (Å)'); a.legend(loc='upper left',handletextpad=.1,borderaxespad=0)
     a.set_title('Most outliers have low pLDDT'); letter(a,'a',-.16)
     bins=read('confidence_bins'); lab=['<50','50–70','70–90','≥90']; order=['0-50','50-70','70-90','90-100']
+    counts={}
     for nm,col,mk,ls,t in (('AF FVIII / 2R7E',INK,'o','-','FVIII'),('AF FIX / 1RFN',BC,'s','--','FIX')):
         r={q['bin']:q for q in bins if q['comparison']==nm}
+        counts[t]=[int(r[k]['N']) for k in order]
         b.plot(range(4),[float(r[k]['mean_lddt']) for k in order],mk+ls,color=col,ms=4.5,lw=1.2,label=t)
         c.plot(range(4),[float(r[k]['rmsd_contribution_percent']) for k in order],mk+ls,color=col,ms=4.5,lw=1.2,label=t)
-    for ax in (b,c): ax.set_xticks(range(4)); ax.set_xticklabels(lab); ax.set_xlabel('pLDDT band'); ax.set_xlim(-.25,3.25)
+    tick=[f"{l}\n{counts['FVIII'][i]}\n{counts['FIX'][i]}" for i,l in enumerate(lab)]
+    for ax in (b,c):
+        ax.set_xticks(range(4)); ax.set_xticklabels(tick,fontsize=6.5); ax.set_xlim(-.25,3.25)
+        ax.set_xlabel('pLDDT band, with residues compared\n(FVIII above, FIX below)',fontsize=7.5)
+        ax.text(-.22,-.145,'n',transform=ax.transAxes,fontsize=6.5,color=G1,ha='right')
     b.set_ylim(.35,1.02); b.set_ylabel('Mean Cα lDDT'); b.set_title('Agreement rises with pLDDT'); b.legend(loc='lower right')
     c.set_ylim(-3,90); c.set_ylabel('Share of squared deviation (%)',labelpad=2); c.set_title('Low pLDDT holds the error'); c.legend(loc='upper right'); letter(b,'b',-.3); letter(c,'c',-.3)
     return fig
@@ -69,14 +84,15 @@ def figure3():
         for xx,w in ((.5,'inside'),(2.85,'outside')): ax.text(xx,-.265,w,transform=ax.get_xaxis_transform(),ha='center',va='top',fontsize=8)
         if k: ax.set_yticklabels([])
         else: ax.set_ylabel('pLDDT at annotated site'); letter(ax,'a',-.25)
-    D=read('decomposition'); S=['primary entry','any PDB entry','folded domain']
+    D=[q for q in read('component_ranges') if q['rule']=='main']; S=['primary entry','any PDB entry','folded domain']
     for k,n in enumerate(NAME):
         ax=fig.add_subplot(gs[1,k]); 
         for i,s in enumerate(S):
-            r=next(q for q in D if q['protein']==n and q['stratifier']==s); y=2-i
-            for key,a,dy,c,m in (('composition','comp',.14,G1,'s'),('within','within',-.14,'#7A3E9D','o')):
-                ax.plot([float(r[a+'_low']),float(r[a+'_high'])],[y+dy]*2,color=c,lw=1.3); ax.plot(float(r[key]),y+dy,m,color=c,ms=4.5,label={'composition':'Composition','within':'Within strata'}[key] if i==0 else None)
-        g=float(r['gap']); ax.axvline(g,color=PC,lw=.8,ls=(0,(4,3))); ax.axvline(0,color='#888888',lw=.6)
+            r=next(q for q in D if q['protein']==n and q['division']==s); y=2-i
+            for key,a,dy,c,m in (('composition_points','comp',.14,G1,'s'),('within_points','within',-.14,'#7A3E9D','o')):
+                ax.plot([float(r[a+'_low']),float(r[a+'_high'])],[y+dy]*2,color=c,lw=1.3); ax.plot(float(r[key]),y+dy,m,color=c,ms=4.5,label={'composition_points':'Composition','within_points':'Within strata'}[key] if i==0 else None)
+            if r['stratum_support']=='unsupported': ax.text(-5.4,y,'*',fontsize=10,color=G1,va='center',ha='left')
+        g=float(r['total_points']); ax.axvline(g,color=PC,lw=.8,ls=(0,(4,3))); ax.axvline(0,color='#888888',lw=.6)
         ax.set_xlim(-6,50); ax.set_ylim(-.5,2.95); ax.set_yticks([2,1,0]); ax.set_yticklabels(['Primary\nentry','Any PDB\nentry','Folded\ndomain'] if k==0 else [])
         ax.text(g+1.0 if n!='FVIII' else g-1.0,2.72,f'total {g:.1f}',fontsize=8,color=PC,ha='left' if n!='FVIII' else 'right',va='center')
         ax.set_xlabel('Contribution to P − B (points)' if k==1 else ''); ax.set_title(NAME[n],pad=5)
@@ -95,7 +111,7 @@ def figure4():
             ax.fill_between(t,[float(x['q25']) for x in r],[float(x['q75']) for x in r],color=c,alpha=.15,lw=0)
             ax.plot(t,[float(x['median_weight']) for x in r],ls,color=c,lw=1.3,label=lab)
         ax.set_xlim(0,max(t)); ax.set_ylim(-.02,1.02); ax.set_title(NAME[n],pad=4); ax.set_xlabel('Annotated sites seen' if k==1 else '')
-        if k==0: ax.set_ylabel('Posterior model weight'); pass
+        if k==0: ax.set_ylabel('Posterior model probability\n(equal priors)')
     h,l=axs[0].get_legend_handles_labels(); fig.legend(h,l,loc='lower center',ncol=4,handlelength=2.4,bbox_to_anchor=(.53,-.01))
     return fig
 FIG['Figure_4']=figure4

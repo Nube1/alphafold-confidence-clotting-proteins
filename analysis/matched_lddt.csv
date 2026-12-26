@@ -1,0 +1,9 @@
+protein,set,reference,N_matched,model_vs_reference,x1_vs_x2,paired_difference,difference_low,difference_high,replicates
+FVIII,all matched residues,2R7E,1259,0.7656,0.7148,0.0508,0.03589,0.06609,2000
+FVIII,"matched residues, pLDDT 70 or more",2R7E,1179,0.7833,0.727,0.05627,,,
+FVIII,all matched residues,3CDZ,1259,0.8229,0.7148,0.1081,0.08336,0.1384,2000
+FVIII,"matched residues, pLDDT 70 or more",3CDZ,1179,0.8386,0.727,0.1115,,,
+FIX,all matched residues,1RFN,291,0.9222,0.9389,-0.01674,-0.0501,0.01371,2000
+FIX,"matched residues, pLDDT 70 or more",1RFN,261,0.94,0.9385,0.001438,,,
+FIX,all matched residues,3LC3,291,0.9154,0.9389,-0.02353,-0.05321,0.005219,2000
+FIX,"matched residues, pLDDT 70 or more",3LC3,261,0.9326,0.9385,-0.00589,,,

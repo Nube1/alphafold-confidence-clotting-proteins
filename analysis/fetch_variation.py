@@ -7,7 +7,8 @@ the fields the analysis reads:
 
   top level   accession, sequence, sequenceVersion
   feature     type, begin, end, wildType, alternativeSequence, consequenceType,
-              clinicalSignificances (type, sources, reviewStatus)
+              clinicalSignificances (type, sources, reviewStatus),
+              association (name, disease)
 
 The analysis gives the same tables from the reduced files as from the full responses.
 variation_sha256.txt records the SHA-256 of each full response retrieved on 20 December 2026.
@@ -26,6 +27,7 @@ ACCESSIONS = ('P00451', 'P00740', 'P04275')
 URL = 'https://www.ebi.ac.uk/proteins/api/variation/'
 FEATURE_KEYS = ('type', 'begin', 'end', 'wildType', 'alternativeSequence', 'consequenceType')
 SIGNIFICANCE_KEYS = ('type', 'sources', 'reviewStatus')
+ASSOCIATION_KEYS = ('name', 'disease')
 
 
 def reduce(record):
@@ -34,6 +36,8 @@ def reduce(record):
     out['features'] = []
     for f in record['features']:
         g = {k: f[k] for k in FEATURE_KEYS if k in f}
+        if 'association' in f:
+            g['association'] = [{k: a[k] for k in ASSOCIATION_KEYS if k in a} for a in f['association']]
         if 'clinicalSignificances' in f:
             g['clinicalSignificances'] = [{k: t[k] for k in SIGNIFICANCE_KEYS if k in t}
                                           for t in f['clinicalSignificances']]

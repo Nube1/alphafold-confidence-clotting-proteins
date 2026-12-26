@@ -1,0 +1,19 @@
+protein,quantity,comparison,N,estimate,median_abs_rsa_difference,note
+FVIII,rsa,2R7E chain A alone against chains A and B,693,0.9331,0,effect of the chains present when the surface is computed
+FVIII,packing,2R7E chain A alone against chains A and B,693,0.9234,,effect of the chains present when the surface is computed
+FVIII,rsa,full-length model against the model trimmed to the crystallised construct,1443,0.9965,0,effect of segments absent from the crystal construct
+FVIII,packing,full-length model against the model trimmed to the crystallised construct,1443,0.9981,,effect of segments absent from the crystal construct
+FVIII,rsa,residues whose relative solvent accessibility moves by more than 0.05 on trimming,1443,31,,these lie at the edges of the segments the construct omits
+FVIII,coverage,pLDDT 0-50,1082,79,,"positions in the band, and how many of them any crystal structure resolves"
+FVIII,coverage,pLDDT 50-70,86,75,,"positions in the band, and how many of them any crystal structure resolves"
+FVIII,coverage,pLDDT 70-90,463,463,,"positions in the band, and how many of them any crystal structure resolves"
+FVIII,coverage,pLDDT 90-100,720,720,,"positions in the band, and how many of them any crystal structure resolves"
+FIX,rsa,1RFN chain A alone against chains A and B,235,0.9537,0,effect of the chains present when the surface is computed
+FIX,packing,1RFN chain A alone against chains A and B,235,0.9645,,effect of the chains present when the surface is computed
+FIX,rsa,full-length model against the model trimmed to the crystallised construct,415,0.9978,0,effect of segments absent from the crystal construct
+FIX,packing,full-length model against the model trimmed to the crystallised construct,415,0.9987,,effect of segments absent from the crystal construct
+FIX,rsa,residues whose relative solvent accessibility moves by more than 0.05 on trimming,415,7,,these lie at the edges of the segments the construct omits
+FIX,coverage,pLDDT 0-50,53,4,,"positions in the band, and how many of them any crystal structure resolves"
+FIX,coverage,pLDDT 50-70,62,26,,"positions in the band, and how many of them any crystal structure resolves"
+FIX,coverage,pLDDT 70-90,113,76,,"positions in the band, and how many of them any crystal structure resolves"
+FIX,coverage,pLDDT 90-100,233,185,,"positions in the band, and how many of them any crystal structure resolves"

@@ -1,0 +1,4 @@
+protein,accession,retained_variants,match_precursor,match_mature_shift,mature_offset,mature_chain_starts,domain_boundaries_on
+FVIII,P00451,475,475,12,19,20,UniProt precursor numbering
+FIX,P00740,228,228,14,46,47,UniProt precursor numbering
+VWF,P04275,687,687,46,22,23,UniProt precursor numbering

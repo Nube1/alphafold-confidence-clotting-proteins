@@ -1,0 +1,557 @@
+protein,position,category,pLDDT,rule,indications
+FVIII,26,P,95.440000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,30,P,92.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,35,P,87.620000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,41,P,50.000000,restricted,"Hemophilia A (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,73,P,94.310000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,88,P,90.750000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,89,P,89.750000,restricted,Adenomas and Adenocarcinomas; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,99,P,92.310000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,103,P,93.750000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,104,P,94.880000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,108,P,96.250000,restricted,"Adenomas and Adenocarcinomas; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,110,P,94.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,112,P,91.380000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,117,P,95.810000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,126,P,90.060000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,128,P,92.940000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,130,P,92.120000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,132,P,91.560000,restricted,"F8-related disorder; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,133,P,90.310000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,135,P,87.120000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,137,P,83.750000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,159,P,92.620000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,164,P,89.120000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,165,P,92.380000,restricted,Adenomas and Adenocarcinomas; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,170,P,87.690000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,173,P,94.000000,restricted,F8-related disorder
+FVIII,181,P,94.190000,restricted,F8-related disorder; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,185,P,94.060000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,189,P,92.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,192,P,94.750000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,200,P,87.690000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,217,P,94.880000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,222,P,91.000000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Nonpapillary renal cell carcinoma
+FVIII,224,P,87.440000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,228,P,88.000000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,243,P,30.640000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,245,P,46.160000,restricted,"Cystic, Mucinous and Serous Neoplasms; Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,254,P,93.620000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,256,P,92.690000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,262,P,89.190000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,278,P,92.880000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,279,P,92.060000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,281,P,89.380000,restricted,
+FVIII,285,P,90.120000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,291,P,85.310000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,293,P,88.060000,restricted,
+FVIII,294,P,90.190000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,299,P,84.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,301,P,91.250000,restricted,Adenomas and Adenocarcinomas; F8-related disorder; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Severe hemophilia A
+FVIII,308,P,87.940000,restricted,Adenomas and Adenocarcinomas; F8-related disorder; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,312,P,94.620000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,314,P,94.000000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,323,P,86.310000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,327,P,92.440000,restricted,F8-related disorder; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,328,P,91.810000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,329,P,91.440000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,331,P,86.690000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,340,P,90.810000,restricted,"Factor VII deficiency; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,344,P,91.880000,restricted,"Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,348,P,80.250000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,365,P,38.440000,restricted,F8-related disorder; Factor VIII deficiency; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Squamous Cell Neoplasms
+FVIII,390,P,35.690000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,391,P,30.250000,restricted,Adenomas and Adenocarcinomas; FACTOR VIII (OKAYAMA); Factor VIII deficiency; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Nevi and Melanomas
+FVIII,392,P,36.410000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,409,P,95.190000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,415,P,88.810000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,422,P,59.380000,restricted,"Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,431,P,86.310000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,439,P,87.810000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,444,P,95.190000,restricted,
+FVIII,450,P,93.810000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,455,P,89.120000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB)
+FVIII,458,P,88.560000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,473,P,87.880000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,488,P,93.310000,restricted,
+FVIII,494,P,94.060000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,498,P,84.500000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,502,P,87.440000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,530,P,92.750000,restricted,
+FVIII,534,P,90.880000,restricted,"Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,541,P,86.250000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,544,P,84.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,546,P,85.750000,restricted,Factor VIII deficiency; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Nevi and Melanomas
+FVIII,547,P,90.000000,restricted,
+FVIII,550,P,93.500000,restricted,"Factor VIII deficiency; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Mild hemophilia A; Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,554,P,93.380000,restricted,F8-related disorder; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,561,P,93.440000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,566,P,95.000000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,577,P,74.000000,restricted,Adenomas and Adenocarcinomas; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,584,P,68.500000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,585,P,65.120000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,593,P,94.310000,restricted,
+FVIII,595,P,94.000000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,603,P,93.880000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,604,P,94.120000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,605,P,94.810000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,609,P,92.620000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,612,P,89.250000,restricted,"Cystic, Mucinous and Serous Neoplasms; Factor VIII deficiency; Familial aortopathy; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,631,P,91.810000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,633,P,92.690000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,636,P,93.690000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,637,P,92.880000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,651,P,85.560000,restricted,
+FVIII,653,P,86.940000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,663,P,83.620000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,669,P,92.560000,restricted,
+FVIII,677,P,92.250000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,681,P,83.810000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,682,P,88.560000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,683,P,92.060000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,696,P,92.940000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,700,P,88.810000,restricted,"Cystic, Mucinous and Serous Neoplasms; Ductal and Lobular Neoplasms; Hereditary factor IX deficiency disease (HEMB)"
+FVIII,701,P,89.560000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,713,P,85.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,717,P,86.810000,restricted,"Adenomas and Adenocarcinomas; Epithelial Neoplasms, NOS; Gliomas; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Nevi and Melanomas; Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,721,P,90.750000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,723,P,91.810000,restricted,"Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,739,P,32.380000,restricted,F8-related disorder; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,947,P,30.220000,restricted,"Hemophilia A (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,963,P,29.060000,restricted,"Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,1057,P,30.160000,restricted,"Hemophilia A (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,1367,P,26.300000,restricted,"Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,1610,P,32.440000,restricted,"Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,1688,P,30.080000,restricted,
+FVIII,1699,P,41.310000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Inborn genetic diseases
+FVIII,1708,P,27.550000,restricted,Adenomas and Adenocarcinomas; F8-related disorder; FACTOR VIII (EAST HARTFORD); Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1715,P,88.380000,restricted,"Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Nevi and Melanomas; Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,1717,P,92.310000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1723,P,95.620000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Nevi and Melanomas
+FVIII,1728,P,85.000000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1729,P,72.880000,restricted,"Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,1740,P,45.910000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1764,P,85.560000,restricted,"Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,1768,P,82.120000,restricted,Ductal and Lobular Neoplasms; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1769,P,79.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1770,P,84.500000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1775,P,92.940000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1779,P,94.060000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1791,P,93.940000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1794,P,95.690000,restricted,"Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,1800,P,91.940000,restricted,Adenomas and Adenocarcinomas; F8-related disorder; Factor VIII deficiency; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1803,P,93.190000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1806,P,90.690000,restricted,
+FVIII,1814,P,55.590000,restricted,
+FVIII,1836,P,90.810000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1842,P,91.440000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1843,P,90.810000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1844,P,91.810000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1845,P,89.190000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1865,P,92.500000,restricted,"Cystic, Mucinous and Serous Neoplasms; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)"
+FVIII,1867,P,93.120000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1869,P,92.440000,restricted,
+FVIII,1873,P,96.190000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1889,P,83.750000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1899,P,95.560000,restricted,
+FVIII,1904,P,91.060000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Transitional Cell Papillomas and Carcinomas
+FVIII,1936,P,89.060000,restricted,"Adenomas and Adenocarcinomas; Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,1938,P,93.000000,restricted,Ductal and Lobular Neoplasms; Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1941,P,94.940000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1951,P,93.810000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1952,P,94.060000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1959,P,94.940000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1960,P,96.190000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1967,P,85.190000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1973,P,93.940000,restricted,Factor VIII deficiency; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB)
+FVIII,1979,P,88.500000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,1980,P,93.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Nonpapillary renal cell carcinoma
+FVIII,1981,P,94.810000,restricted,
+FVIII,1985,P,91.060000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2000,P,87.120000,restricted,"Hereditary factor VIII deficiency disease (HEMA); Thyroid cancer, nonmedullary, 1"
+FVIII,2015,P,94.880000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2016,P,94.120000,restricted,"Adenomas and Adenocarcinomas; Factor VIII deficiency; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Thyroid cancer, nonmedullary, 1"
+FVIII,2018,P,93.810000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2023,P,91.060000,restricted,"Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,2028,P,87.750000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB)
+FVIII,2030,P,93.880000,restricted,"F8-related disorder; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Inborn genetic diseases; Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,2035,P,94.690000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2038,P,88.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2040,P,89.190000,restricted,Hereditary factor VIII deficiency disease (HEMA); Nonpapillary renal cell carcinoma
+FVIII,2065,P,90.940000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2088,P,92.000000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2091,P,94.810000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2093,P,96.000000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2099,P,94.190000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2102,P,93.880000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2107,P,93.310000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Not Reported
+FVIII,2109,P,90.690000,restricted,
+FVIII,2120,P,94.810000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2124,P,94.690000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2134,P,92.120000,restricted,
+FVIII,2135,P,85.810000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2138,P,66.250000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2145,P,92.000000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB)
+FVIII,2148,P,94.310000,restricted,Adenomas and Adenocarcinomas; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2152,P,88.750000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2169,P,95.310000,restricted,"Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,2172,P,95.380000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2173,P,92.500000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2178,P,91.620000,restricted,Ductal and Lobular Neoplasms; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2182,P,95.750000,restricted,"Adenomas and Adenocarcinomas; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,2183,P,95.000000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2184,P,95.120000,restricted,"F8-related disorder; Hereditary factor VIII deficiency disease (HEMA); Thyroid cancer, nonmedullary, 1"
+FVIII,2185,P,95.750000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2192,P,89.120000,restricted,F8-related disorder
+FVIII,2198,P,90.000000,restricted,Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2206,P,93.310000,restricted,"Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,2208,P,93.940000,restricted,"F8-related disorder; Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,2211,P,95.120000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2213,P,93.440000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2220,P,82.000000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2227,P,94.690000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2228,P,95.310000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2229,P,92.440000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB)
+FVIII,2233,P,85.690000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2240,P,95.000000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2248,P,95.190000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2252,P,95.190000,restricted,
+FVIII,2265,P,93.500000,restricted,Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2271,P,81.560000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2274,P,94.250000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2290,P,92.120000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2307,P,90.000000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2311,P,89.810000,restricted,Adenomas and Adenocarcinomas; Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2317,P,83.690000,restricted,"Thrombophilia, X-linked, due to factor 8 defect"
+FVIII,2319,P,86.190000,restricted,Adenomas and Adenocarcinomas; Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2323,P,92.060000,restricted,Complex Epithelial Neoplasms; Hemophilia A (HEMA); Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2326,P,96.440000,restricted,Hemophilia A (HEMA); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Nevi and Melanomas
+FVIII,2339,P,96.000000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,2341,P,94.440000,restricted,Hereditary factor VIII deficiency disease (HEMA)
+FVIII,215,B,94.310000,restricted,
+FVIII,330,B,87.250000,restricted,
+FVIII,355,B,32.910000,restricted,
+FVIII,463,B,76.380000,restricted,
+FVIII,503,B,87.620000,restricted,
+FVIII,610,B,89.880000,restricted,
+FVIII,738,B,40.160000,restricted,
+FVIII,818,B,30.590000,restricted,
+FVIII,845,B,28.330000,restricted,
+FVIII,895,B,25.950000,restricted,
+FVIII,899,B,26.300000,restricted,
+FVIII,949,B,23.580000,restricted,
+FVIII,983,B,29.730000,restricted,
+FVIII,987,B,26.160000,restricted,
+FVIII,1022,B,29.590000,restricted,
+FVIII,1055,B,31.700000,restricted,
+FVIII,1079,B,23.090000,restricted,
+FVIII,1088,B,31.530000,restricted,
+FVIII,1094,B,28.030000,restricted,
+FVIII,1126,B,24.920000,restricted,
+FVIII,1295,B,23.390000,restricted,
+FVIII,1327,B,30.270000,restricted,
+FVIII,1425,B,31.800000,restricted,
+FVIII,1445,B,25.620000,restricted,
+FVIII,1503,B,26.590000,restricted,
+FVIII,1560,B,38.910000,restricted,
+FVIII,1587,B,27.770000,restricted,
+FVIII,1638,B,30.810000,restricted,
+FVIII,1734,B,42.530000,restricted,
+FVIII,2242,B,92.940000,restricted,
+FVIII,2257,B,89.500000,restricted,
+FIX,18,P,65.500000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,23,P,59.000000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,27,P,58.190000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,28,P,56.380000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,29,P,64.190000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,30,P,70.250000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,37,P,72.810000,restricted,"Warfarin sensitivity, X-linked; Warfarin sensitivity, X-linked (WARFS)"
+FIX,43,P,60.590000,restricted,"F9-related disorder; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Nevi and Melanomas; Thrombophilia, X-linked, due to factor 9 defect"
+FIX,46,P,63.380000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,48,P,49.280000,restricted,"Cystic, Mucinous and Serous Neoplasms; Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,50,P,58.250000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,54,P,64.940000,restricted,
+FIX,55,P,70.620000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect; Warfarin sensitivity, X-linked"
+FIX,64,P,89.440000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,66,P,85.440000,restricted,Ductal and Lobular Neoplasms; Hereditary factor IX deficiency disease (HEMB)
+FIX,69,P,88.810000,restricted,
+FIX,73,P,90.310000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,75,P,92.310000,restricted,"Adenomas and Adenocarcinomas; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 9 defect; Warfarin sensitivity, X-linked"
+FIX,76,P,89.940000,restricted,
+FIX,79,P,89.940000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,87,P,90.940000,restricted,
+FIX,91,P,90.060000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,93,P,90.120000,restricted,Adenomas and Adenocarcinomas; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,94,P,90.250000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,95,P,90.880000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,96,P,92.380000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,101,P,96.120000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,102,P,96.940000,restricted,Hemophilia B (HEMB)
+FIX,105,P,90.120000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,106,P,94.380000,restricted,"F9-related disorder; Gliomas; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Squamous Cell Neoplasms; Thrombophilia, X-linked, due to factor 9 defect; Warfarin sensitivity, X-linked"
+FIX,110,P,91.250000,restricted,Adenomas and Adenocarcinomas; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,115,P,94.310000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,119,P,92.250000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,123,P,86.500000,restricted,"Adenomas and Adenocarcinomas; Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,128,P,93.310000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,134,P,84.940000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,136,P,77.690000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FIX,138,P,83.690000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,139,P,83.750000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,141,P,89.560000,restricted,
+FIX,153,P,88.190000,restricted,F9-related disorder
+FIX,155,P,93.620000,restricted,F9-related disorder
+FIX,160,P,92.940000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,161,P,95.560000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,166,P,92.000000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,169,P,94.380000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,170,P,95.190000,restricted,
+FIX,174,P,94.940000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,178,P,96.310000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,181,P,92.380000,restricted,Adenomas and Adenocarcinomas; Hereditary factor IX deficiency disease (HEMB)
+FIX,191,P,36.250000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 9 defect; Warfarin sensitivity, X-linked"
+FIX,226,P,39.160000,restricted,"F9-related disorder; Hemophilia B (HEMB); Hemophilia b(m); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,228,P,50.660000,restricted,Hemophilia B (HEMB); Hemophilia b(m); Hereditary factor IX deficiency disease (HEMB)
+FIX,233,P,91.880000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,236,P,93.500000,restricted,F9-related disorder
+FIX,237,P,94.880000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,240,P,98.060000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,244,P,91.690000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,252,P,89.440000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,262,P,98.120000,restricted,
+FIX,266,P,94.940000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,268,P,90.560000,restricted,Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FIX,279,P,96.880000,restricted,"Adenomas and Adenocarcinomas; Gliomas; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,280,P,95.690000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,291,P,95.750000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,294,P,96.940000,restricted,"Cystic, Mucinous and Serous Neoplasms; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,296,P,95.310000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,297,P,94.810000,restricted,"Thrombophilia, X-linked, due to factor 9 defect"
+FIX,305,P,96.000000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,315,P,96.250000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,316,P,97.620000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,335,P,96.880000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,337,P,93.560000,restricted,Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FIX,342,P,92.310000,restricted,"F9-related disorder; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Lymphoid Leukemias; Thrombophilia, X-linked, due to factor 9 defect; Warfarin sensitivity, X-linked"
+FIX,344,P,88.120000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,353,P,93.190000,restricted,"F9-related disorder; Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,354,P,92.500000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,355,P,91.190000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,357,P,75.120000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA)
+FIX,363,P,59.750000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,369,P,91.120000,restricted,"Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,372,P,88.880000,restricted,Hereditary factor IX deficiency disease (HEMB); Inborn genetic diseases
+FIX,374,P,91.190000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,379,P,92.620000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,380,P,95.380000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,382,P,93.000000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,384,P,93.880000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect; Thrombophilia, X-linked, due to factor IX defect (THPH8)"
+FIX,392,P,94.500000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect; Warfarin sensitivity, X-linked"
+FIX,394,P,96.310000,restricted,"Hereditary factor IX deficiency disease (HEMB); Not Reported; Thrombophilia, X-linked, due to factor 9 defect"
+FIX,395,P,95.440000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,396,P,93.880000,restricted,"Adenomas and Adenocarcinomas; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,397,P,92.750000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,398,P,90.000000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,406,P,63.910000,restricted,Hereditary factor IX deficiency disease (HEMB)
+FIX,410,P,79.310000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,411,P,86.880000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,414,P,96.560000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,424,P,96.120000,restricted,"Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,430,P,91.500000,restricted,
+FIX,432,P,77.620000,restricted,"Gliomas; Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect"
+FIX,436,P,66.000000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,442,P,90.060000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Nevi and Melanomas
+FIX,443,P,93.120000,restricted,"Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB); Thrombophilia, X-linked, due to factor 9 defect; Warfarin sensitivity, X-linked"
+FIX,449,P,96.940000,restricted,"Hemophilia B (HEMB); Hereditary factor VIII deficiency disease (HEMA); Thrombophilia, X-linked, due to factor 9 defect; Warfarin sensitivity, X-linked"
+FIX,453,P,97.500000,restricted,Hemophilia B (HEMB); Hereditary factor IX deficiency disease (HEMB)
+FIX,454,P,97.690000,restricted,Hemophilia B (HEMB)
+FIX,3,B,38.380000,restricted,
+FIX,7,B,40.780000,restricted,
+FIX,36,B,71.810000,restricted,
+FIX,39,B,68.060000,restricted,
+FIX,44,B,61.160000,restricted,
+FIX,59,B,87.310000,restricted,
+FIX,175,B,94.000000,restricted,
+FIX,194,B,30.030000,restricted,
+FIX,195,B,32.590000,restricted,
+FIX,197,B,33.750000,restricted,
+FIX,220,B,28.080000,restricted,
+FIX,227,B,46.340000,restricted,
+FIX,238,B,96.440000,restricted,
+FIX,257,B,97.500000,restricted,
+FIX,303,B,95.880000,restricted,
+FIX,323,B,98.120000,restricted,
+FIX,331,B,97.620000,restricted,
+FIX,350,B,90.310000,restricted,
+FIX,461,B,63.560000,restricted,
+VWF,19,P,27.270000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,86,P,92.750000,restricted,VWF-related disorder
+VWF,113,P,86.440000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,141,P,88.880000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 1 (VWD1)
+VWF,150,P,91.560000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 3 (VWD3)
+VWF,273,P,90.565000,restricted,Hereditary von Willebrand disease; Nevi and Melanomas; VWF-related disorder; von Willebrand disease 1 (VWD1); von Willebrand disease 3 (VWD3); von Willebrand disease type 1 (VWD1); von Willebrand disease type 3 (VWD3)
+VWF,275,P,91.845000,restricted,von Willebrand disease type 2 (VWD2); von Willebrand disease type 3 (VWD3)
+VWF,528,P,91.880000,restricted,Von Willebrand disease type 2A; von Willebrand disease 2 (VWD2); von Willebrand disease type 2 (VWD2)
+VWF,542,P,92.440000,restricted,Hereditary von Willebrand disease
+VWF,570,P,78.120000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,641,P,85.250000,restricted,Hereditary von Willebrand disease
+VWF,652,P,86.155000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,687,P,87.655000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,760,P,32.840000,restricted,"Adenomas and Adenocarcinomas; Cystic, Mucinous and Serous Neoplasms; Gliomas; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 2N (VWD2N); von Willebrand disease type 3 (VWD3); von Willebrand disorder (VWD)"
+VWF,768,P,83.220000,restricted,"Cystic, Mucinous and Serous Neoplasms; Hereditary von Willebrand disease"
+VWF,788,P,84.905000,restricted,von Willebrand disease 2 (VWD2)
+VWF,791,P,89.910000,restricted,Hereditary von Willebrand disease; von Willebrand disease 2 (VWD2); von Willebrand disease type 2 (VWD2); von Willebrand disease type 2N (VWD2N)
+VWF,795,P,86.000000,restricted,von Willebrand disease type 2N (VWD2N)
+VWF,804,P,74.560000,restricted,von Willebrand disease type 2N (VWD2N)
+VWF,816,P,88.880000,restricted,Hereditary von Willebrand disease; von Willebrand disease 2 (VWD2); von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 2N (VWD2N); von Willebrand disease type 3 (VWD3)
+VWF,854,P,87.880000,restricted,Hereditary von Willebrand disease; VWF-related disorder; von Willebrand disease 2 (VWD2); von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 2N (VWD2N); von Willebrand disease type 3 (VWD3); von Willebrand disorder (VWD)
+VWF,879,P,92.690000,restricted,Adenomas and Adenocarcinomas; von Willebrand disease type 2N (VWD2N)
+VWF,895,P,97.120000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,979,P,92.060000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,1053,P,82.530000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1060,P,91.625000,restricted,von Willebrand disease 2 (VWD2); von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 2N (VWD2N)
+VWF,1078,P,86.310000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,1105,P,93.535000,restricted,
+VWF,1120,P,92.720000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 2 (VWD2)
+VWF,1130,P,89.970000,restricted,
+VWF,1144,P,88.970000,restricted,
+VWF,1146,P,93.065000,restricted,Hereditary von Willebrand disease; Von Willebrand disease type 2A; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2)
+VWF,1149,P,94.780000,restricted,Von Willebrand disease type 2A; von Willebrand disease 1 (VWD1); von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2)
+VWF,1156,P,91.130000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 1 (VWD1); von Willebrand disease type 3 (VWD3); von Willebrand disorder (VWD)
+VWF,1180,P,88.125000,restricted,Hereditary von Willebrand disease; Von Willebrand disease type 2A
+VWF,1190,P,88.780000,restricted,Hereditary von Willebrand disease; Von Willebrand disease type 2A; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 3 (VWD3)
+VWF,1205,P,76.120000,restricted,Hereditary von Willebrand disease; VWF-related disorder; von Willebrand disease type 1 (VWD1); von Willebrand disorder (VWD)
+VWF,1227,P,80.620000,restricted,von Willebrand disease type 3 (VWD3)
+VWF,1266,P,37.000000,restricted,EBV-positive nodal T- and NK-cell lymphoma; Hereditary von Willebrand disease; VWF-related disorder; Von Willebrand disease type 2B; von Willebrand disease 2 (VWD2); von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 3 (VWD3)
+VWF,1268,P,50.280000,restricted,Hereditary von Willebrand disease; Von Willebrand disease type 2B; von Willebrand disease 2 (VWD2); von Willebrand disease type 2 (VWD2); von Willebrand disorder (VWD)
+VWF,1272,P,83.440000,restricted,Von Willebrand disease type 2A; von Willebrand disease 2 (VWD2); von Willebrand disease type 2 (VWD2)
+VWF,1281,P,97.380000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,1282,P,96.750000,restricted,Von Willebrand disease type 2B; von Willebrand disease type 2 (VWD2)
+VWF,1285,P,93.120000,restricted,von Willebrand disease type 2 (VWD2); von Willebrand disease type 2M (VWD2M)
+VWF,1288,P,92.250000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2)
+VWF,1293,P,95.380000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1306,P,90.380000,restricted,Hereditary von Willebrand disease; VWF-related disorder; Von Willebrand disease type 2B; von Willebrand disease 2 (VWD2); von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 3 (VWD3); von Willebrand disorder (VWD)
+VWF,1307,P,90.380000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1308,P,88.250000,restricted,Adenomas and Adenocarcinomas; Hereditary von Willebrand disease; Von Willebrand disease type 2B; von Willebrand disease 2 (VWD2); von Willebrand disease type 2 (VWD2)
+VWF,1309,P,88.560000,restricted,Hereditary von Willebrand disease; Von Willebrand disease type 2B
+VWF,1310,P,85.190000,restricted,Von Willebrand disease type 2B; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2)
+VWF,1314,P,90.880000,restricted,Von Willebrand disease type 2B; von Willebrand disease 2 (VWD2)
+VWF,1315,P,93.060000,restricted,"Cystic, Mucinous and Serous Neoplasms; Hereditary von Willebrand disease; Inborn genetic diseases; Squamous Cell Neoplasms; VWF-related disorder; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 2M (VWD2M); von Willebrand disorder (VWD)"
+VWF,1316,P,94.880000,restricted,Hereditary von Willebrand disease; Von Willebrand disease type 2B; von Willebrand disease 2 (VWD2); von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 3 (VWD3)
+VWF,1321,P,94.060000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1324,P,83.880000,restricted,von Willebrand disease 2 (VWD2); von Willebrand disease type 2 (VWD2); von Willebrand disease type 2M (VWD2M)
+VWF,1325,P,89.060000,restricted,
+VWF,1337,P,82.060000,restricted,Von Willebrand disease type 2B; von Willebrand disease type 1 (VWD1)
+VWF,1340,P,89.310000,restricted,VWF-related disorder
+VWF,1341,P,93.310000,restricted,Adenomas and Adenocarcinomas; Hereditary von Willebrand disease; VWF-related disorder; Von Willebrand disease type 2B; von Willebrand disease 2 (VWD2); von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disorder (VWD)
+VWF,1359,P,89.250000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,1361,P,94.500000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 2M (VWD2M)
+VWF,1365,P,93.880000,restricted,VWF-related disorder; von Willebrand disorder (VWD)
+VWF,1369,P,92.560000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 1 (VWD1)
+VWF,1372,P,76.440000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 2 (VWD2)
+VWF,1374,P,83.750000,restricted,Hereditary von Willebrand disease; Von Willebrand disease type 2A; von Willebrand disease 2 (VWD2); von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 2M (VWD2M); von Willebrand disorder (VWD)
+VWF,1379,P,94.500000,restricted,Adenomas and Adenocarcinomas; VWF-related disorder; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2)
+VWF,1387,P,90.000000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,1399,P,91.250000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 2 (VWD2); von Willebrand disease type 2M (VWD2M); von Willebrand disorder (VWD)
+VWF,1415,P,95.250000,restricted,von Willebrand disease type 2M (VWD2M)
+VWF,1416,P,95.190000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 2 (VWD2); von Willebrand disorder (VWD)
+VWF,1417,P,90.940000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1421,P,89.380000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1425,P,92.620000,restricted,"Cystic, Mucinous and Serous Neoplasms; Hereditary von Willebrand disease; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 3 (VWD3)"
+VWF,1437,P,94.060000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disorder (VWD)
+VWF,1460,P,89.190000,restricted,Hereditary von Willebrand disease
+VWF,1462,P,75.560000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1499,P,92.880000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1503,P,96.810000,restricted,
+VWF,1506,P,94.810000,restricted,Hereditary von Willebrand disease; Von Willebrand disease type 2A; von Willebrand disease type 2 (VWD2)
+VWF,1524,P,93.880000,restricted,
+VWF,1542,P,96.120000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1543,P,94.250000,restricted,Hereditary von Willebrand disease
+VWF,1546,P,94.120000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1549,P,94.690000,restricted,
+VWF,1556,P,90.310000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1562,P,94.380000,restricted,
+VWF,1564,P,93.880000,restricted,
+VWF,1573,P,88.500000,restricted,von Willebrand disease type 2 (VWD2)
+VWF,1578,P,93.190000,restricted,Von Willebrand disease type 2A; von Willebrand disease type 2 (VWD2)
+VWF,1579,P,89.940000,restricted,von Willebrand disorder (VWD)
+VWF,1584,P,93.250000,restricted,Hereditary von Willebrand disease; Inborn genetic diseases; Thrombus; VWF-related disorder; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 3 (VWD3); von Willebrand disorder (VWD)
+VWF,1597,P,82.750000,restricted,Hereditary von Willebrand disease; Inborn genetic diseases; Von Willebrand disease type 2A; von Willebrand disease 2 (VWD2); von Willebrand disease type 2 (VWD2)
+VWF,1607,P,96.380000,restricted,Von Willebrand disease type 2A; von Willebrand disease 2 (VWD2); von Willebrand disease type 2 (VWD2)
+VWF,1628,P,95.810000,restricted,Hereditary von Willebrand disease; VWF-related disorder; Von Willebrand disease type 2A; von Willebrand disease 2 (VWD2); von Willebrand disease type 2 (VWD2); von Willebrand disorder (VWD)
+VWF,1629,P,94.620000,restricted,Von Willebrand disease type 2A; von Willebrand disease type 2 (VWD2)
+VWF,1696,P,95.810000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 1 (VWD1)
+VWF,1699,P,90.380000,restricted,Nevi and Melanomas; von Willebrand disease type 2 (VWD2)
+VWF,1716,P,90.000000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,1745,P,83.620000,restricted,von Willebrand disease type 2 (VWD2); von Willebrand disease type 2M (VWD2M)
+VWF,1760,P,89.940000,restricted,
+VWF,1774,P,94.500000,restricted,Hereditary von Willebrand disease
+VWF,1794,P,82.190000,restricted,von Willebrand disease type 1 (VWD1); von Willebrand disorder (VWD)
+VWF,1824,P,94.000000,restricted,Hereditary von Willebrand disease
+VWF,1931,P,67.565000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,1934,P,76.875000,restricted,Hereditary von Willebrand disease; von Willebrand disease type 1 (VWD1); von Willebrand disease type 2 (VWD2); von Willebrand disease type 3 (VWD3)
+VWF,1951,P,87.840000,restricted,
+VWF,2163,P,84.940000,restricted,Hereditary von Willebrand disease
+VWF,2179,P,82.620000,restricted,von Willebrand disease type 1 (VWD1); von Willebrand disorder (VWD)
+VWF,2184,P,89.000000,restricted,von Willebrand disease type 1 (VWD1); von Willebrand disease type 3 (VWD3)
+VWF,2212,P,87.530000,restricted,von Willebrand disease type 3 (VWD3)
+VWF,2248,P,86.845000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,2283,P,85.280000,restricted,von Willebrand disease type 3 (VWD3)
+VWF,2304,P,78.875000,restricted,von Willebrand disease type 1 (VWD1); von Willebrand disease type 3 (VWD3)
+VWF,2325,P,82.780000,restricted,von Willebrand disease type 3 (VWD3)
+VWF,2431,P,83.560000,restricted,
+VWF,2451,P,87.120000,restricted,Hereditary von Willebrand disease
+VWF,2464,P,86.690000,restricted,Hereditary von Willebrand disease; Mature B-Cell Lymphomas; Nevi and Melanomas; von Willebrand disease type 1 (VWD1); von Willebrand disease type 3 (VWD3); von Willebrand disorder (VWD)
+VWF,2465,P,84.440000,restricted,Adenomas and Adenocarcinomas; von Willebrand disease type 2 (VWD2)
+VWF,2484,P,75.560000,restricted,"Cystic, Mucinous and Serous Neoplasms; Hereditary von Willebrand disease"
+VWF,2498,P,84.250000,restricted,Hereditary von Willebrand disease
+VWF,2520,P,84.940000,restricted,
+VWF,2527,P,70.310000,restricted,von Willebrand disease type 1 (VWD1)
+VWF,2578,P,69.440000,restricted,Adenomas and Adenocarcinomas; Hereditary von Willebrand disease
+VWF,2663,P,81.595000,restricted,Malignant tumor of urinary bladder; Von Willebrand disease type 2B; von Willebrand disease type 1 (VWD1)
+VWF,2671,P,75.500000,restricted,von Willebrand disease type 3 (VWD3)
+VWF,2676,P,86.190000,restricted,
+VWF,2773,P,71.065000,restricted,Von Willebrand disease type 2A; von Willebrand disease 2 (VWD2)
+VWF,131,B,85.620000,restricted,
+VWF,294,B,85.125000,restricted,
+VWF,325,B,79.660000,restricted,
+VWF,346,B,89.565000,restricted,
+VWF,471,B,85.690000,restricted,
+VWF,491,B,91.560000,restricted,
+VWF,538,B,91.690000,restricted,
+VWF,576,B,78.940000,restricted,
+VWF,585,B,89.440000,restricted,
+VWF,606,B,84.250000,restricted,
+VWF,624,B,85.125000,restricted,
+VWF,740,B,48.345000,restricted,
+VWF,789,B,86.185000,restricted,
+VWF,817,B,89.000000,restricted,
+VWF,837,B,92.690000,restricted,
+VWF,924,B,94.940000,restricted,
+VWF,967,B,89.880000,restricted,
+VWF,1030,B,77.965000,restricted,
+VWF,1162,B,87.130000,restricted,
+VWF,1231,B,75.880000,restricted,
+VWF,1298,B,93.750000,restricted,
+VWF,1380,B,95.440000,restricted,
+VWF,1381,B,96.440000,restricted,
+VWF,1435,B,92.440000,restricted,
+VWF,1472,B,31.640000,restricted,
+VWF,1513,B,94.690000,restricted,
+VWF,1526,B,91.940000,restricted,
+VWF,1537,B,94.060000,restricted,
+VWF,1565,B,93.750000,restricted,
+VWF,1701,B,77.120000,restricted,
+VWF,1725,B,76.810000,restricted,
+VWF,1795,B,88.190000,restricted,
+VWF,1845,B,60.550000,restricted,
+VWF,2035,B,80.440000,restricted,
+VWF,2063,B,88.000000,restricted,
+VWF,2081,B,80.940000,restricted,
+VWF,2486,B,67.560000,restricted,
+VWF,2561,B,74.620000,restricted,
+VWF,2592,B,76.440000,restricted,
+VWF,2647,B,75.155000,restricted,
+VWF,2666,B,81.655000,restricted,
+VWF,2705,B,63.075000,restricted,
+VWF,2758,B,72.625000,restricted,

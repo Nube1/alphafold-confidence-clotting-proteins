@@ -7,7 +7,7 @@ Each script reads and writes files in the analysis folder, so it is run from the
 """
 import pathlib, subprocess, sys, time
 
-STEPS = ['analyse.py', 'study.py', 'extended.py', 'model_selection.py', 'review_extras.py', 'burial.py', 'figures.py']
+STEPS = ['analyse.py', 'study.py', 'extended.py', 'model_selection.py', 'review_extras.py', 'burial.py', 'phenotype.py', 'matched.py', 'figures.py']
 
 
 def run(folder, figures=True, quiet=False):

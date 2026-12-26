@@ -1,5 +1,43 @@
 # Changes to the analysis
 
+## Version 1.2.0, 26 December 2026
+
+Added in response to review of the manuscript. No number in Tables 1 to 3 or in Supplementary
+Tables S1 to S13 changes; the tables that were Tables 4 to 7 are now Tables 5 to 8, and a new
+Table 4 reports the matched-set comparisons.
+
+- **Indication of the clinical variants (`phenotype.py`).** The variation snapshots now keep the
+  disease terms attached to each ClinVar assertion, and `phenotype.py` restricts the clinical
+  analysis to indications consistent with a germline inherited disorder of haemostasis in that
+  protein, keeping assertions recorded without a disease term. It writes `phenotype_labels.csv`
+  and `phenotype_sites.csv`. The restriction drops 13 FVIII variants, 3 VWF variants and none in
+  FIX, and moves the FVIII difference from 43.6 to 43.5 points. A stricter rule demanding a
+  positive haemophilia or von Willebrand term is also reported: it removes every benign site,
+  because benign assertions are almost always deposited without a disease term.
+- **Paired ranges for both components (`phenotype.py`).** `component_ranges.csv` gives the
+  composition and within-region components in points with ranges from paired circular 30-residue
+  block resampling, the replicates discarded, the replicates in which a stratum held sites of only
+  one group, and the smallest benign stratum. Only the folded-domain division of VWF has ten or
+  more benign sites in both strata.
+- **Numbering check (`phenotype.py`).** `numbering_check.csv` confirms that every retained variant
+  is placed on the UniProt precursor sequence, and counts those that would also match after the
+  mature-chain shift.
+- **Matched-set comparisons (`matched.py`).** The model-to-crystal and crystal-to-crystal
+  comparisons are recomputed on the residues resolved in the model and in both crystal structures,
+  and the paired difference is formed inside each resampling replicate. It writes
+  `matched_burial.csv`, `matched_lddt.csv`, `construct_sensitivity.csv` and
+  `structure_inventory.csv`. The surface calculation is documented in full: probe radius, sphere
+  discretisation, atom selection, occupancy and alternate locations, treatment of ligands and
+  glycans, the asymmetric-unit coordinates used, and the effect of the chains present and of
+  trimming the model to the crystallised construct.
+- **Figures.** Figure 1 states that positions are on the precursor sequence, labels the signal
+  peptide and propeptide, and adds a track for the number of VWF fragment models contributing at
+  each position. Figure 2 prints the number of residues compared in each band. Figure 3 uses the
+  paired block ranges and marks divisions whose strata hold fewer than ten benign sites. Figure 4
+  is relabelled as posterior model probabilities under equal priors.
+- `burial.py` states the probe radius and sphere discretisation explicitly; the values are
+  unchanged, and so are its tables.
+
 ## Version 1.1.0, 26 December 2026
 
 - **Burial and packing density (Section 3.2, Table S13, Figure S1).** `burial.py`

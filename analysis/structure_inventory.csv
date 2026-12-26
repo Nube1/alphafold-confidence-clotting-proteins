@@ -1,0 +1,7 @@
+structure,chains,residues_kept,missing_side_chain_atoms,residues_with_alternate_locations,residues_with_partial_occupancy,residues_with_zero_occupancy_atoms
+FVIII,A,2351,0,0,0,0
+2R7E,AB,1337,0,0,0,0
+3CDZ,AB,1261,0,0,1,0
+AF-P00740-F1-model_v6,A,461,0,0,0,0
+1RFN,AB,292,0,0,0,9
+3LC3,AB,292,0,0,0,18

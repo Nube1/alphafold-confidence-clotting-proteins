@@ -6,8 +6,10 @@ them. Two common ones are computed here from the FVIII and FIX reference models 
 crystal structures of each protein: relative solvent accessibility (RSA), the Shrake-Rupley area of
 a residue divided by the maximum for that residue type (Tien et al. 2013), and packing density, the
 number of other residues with a C-beta (C-alpha for glycine) within 10 A. Chains A and B of each
-crystal entry are used, without ligands, ions or water, and residues are placed on the reference
-sequence as in study.py. A residue is called buried when RSA is below 0.25. Agreement is the
+crystal entry are used, without ligands, glycans, ions or water, and residues are placed on the
+reference sequence as in study.py. The probe radius is 1.40 A and the sphere is discretised with 100
+points. matched.py sets out the atom selection, occupancy and construct questions in full and repeats
+the comparison on one matched set of residues. A residue is called buried when RSA is below 0.25. Agreement is the
 Spearman correlation across residues; ranges are the central 95% of 2,000 resamples of circular
 30-residue blocks along the sequence. The two crystal structures of a protein are compared with
 each other to show the agreement that experimental error and crystal form allow. VWF is left out
@@ -18,7 +20,7 @@ from Bio.PDB import PDBParser, ShrakeRupley
 from Bio.SeqUtils import seq1
 
 warnings.filterwarnings('ignore')
-SEED, NB, BLOCK, BURIED = 20261220, 2000, 30, .25
+SEED, NB, BLOCK, BURIED, PROBE, NPOINTS = 20261220, 2000, 30, .25, 1.40, 100
 MAXASA = dict(zip('ARNDCQEGHILKMFPSTWYV', [129, 274, 195, 193, 167, 225, 223, 104, 224, 197, 201, 236, 224, 240, 159, 155, 172, 285, 263, 174]))
 BANDS = [('0-50', 0, 50), ('50-70', 50, 70), ('70-90', 70, 90), ('90-100', 90, 101), ('70-100', 70, 101), ('all', 0, 101)]
 rng = np.random.default_rng(SEED + 6)
@@ -42,7 +44,7 @@ def features(name, chains, seq):
         if chain.id not in chains: model.detach_child(chain.id); continue
         for res in list(chain):
             if res.id[0] != ' ' or 'CA' not in res or seq1(res.get_resname()) not in MAXASA: chain.detach_child(res.id)
-    ShrakeRupley().compute(model, level='R')
+    ShrakeRupley(probe_radius=PROBE, n_points=NPOINTS).compute(model, level='R')
     res = [r for chain in model for r in chain]
     cb = np.array([(r['CB'] if 'CB' in r else r['CA']).coord for r in res])
     pack = dict(zip(map(id, res), (np.linalg.norm(cb[:, None] - cb[None], axis=2) < 10).sum(1) - 1))

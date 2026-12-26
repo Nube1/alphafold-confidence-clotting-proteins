@@ -33,6 +33,11 @@ position, has no experimental coordinates, and holds 21 of the 31 benign sites.
 | Share due to where the sites lie, any PDB entry | 83% | 56% | −2% |
 | Share due to where the sites lie, folded domain or not | 84% | 70% | 6% |
 
+The clinical analysis keeps only variants whose ClinVar indications are consistent with a
+germline inherited disorder of haemostasis in that protein, together with assertions recorded
+without a disease term. Under the broader rule of the first version the FVIII difference is 43.6
+points rather than 43.5, and the compositional share is the same.
+
 <p align="center">
   <img src="analysis/Figure_3.png" width="620"
        alt="Top row: pLDDT at pathogenic and benign sites inside and outside the primary crystal structure for each protein. Bottom row: the pathogenic minus benign difference split into a composition part and a within-region part under three definitions of region, with 95% ranges.">
@@ -50,9 +55,10 @@ lie (composition) and a part that arises within regions.
   the region, with a range that includes zero (−0.008 to 0.036).
 - In the FVIII heavy chain, 54 of 693 residues hold 87% of the squared coordinate
   deviation from the crystal structure 2R7E, and 46 of the 54 have pLDDT below 50.
-- Burial and packing density computed from the models agree with crystal
-  structures where pLDDT is 70 or more, about as well as two crystal structures
-  agree with each other. Below pLDDT 50 they do not agree at all in FVIII.
+- On the residues resolved in the model and in both crystal structures, burial from the
+  FVIII model agrees with a crystal structure 0.017 better in Spearman correlation than the two
+  crystal structures agree with each other, with a range from −0.012 to 0.044. Below pLDDT 50
+  only 79 of 1,082 FVIII positions are resolved anywhere, so that band cannot be tested.
 
 <p align="center">
   <img src="analysis/Figure_S1.png" width="620"
@@ -78,8 +84,8 @@ python verify.py      # reruns everything in a temporary copy and compares with 
 python run_all.py     # reruns in analysis/ and overwrites the tables and figures
 ```
 
-`verify.py` takes about three minutes and prints one line per table. It ends with
-`28 of 28 tables reproduced` when every regenerated number agrees with the kept
+`verify.py` takes about four minutes and prints one line per table. It ends with
+`36 of 36 tables reproduced` when every regenerated number agrees with the kept
 one. The same check runs on each push (`.github/workflows/verify.yml`).
 
 The scripts run in this order from inside `analysis/`:
@@ -92,7 +98,9 @@ The scripts run in this order from inside `analysis/`:
 | 4 | `model_selection.py` | Bayesian comparison of four models of the label |
 | 5 | `review_extras.py` | review status, FVIII regions, outlier segments, VWF fragments |
 | 6 | `burial.py` | burial and packing density from the models against crystal structures |
-| 7 | `figures.py` | Figures 1 to 4 and Supplementary Figure S1 (PNG, 400 dpi) |
+| 7 | `phenotype.py` | indication-restricted labels, paired component ranges, numbering check |
+| 8 | `matched.py` | matched-set comparisons, construct sensitivity, structure inventory |
+| 9 | `figures.py` | Figures 1 to 4 and Supplementary Figure S1 (PNG, 400 dpi) |
 
 Two scripts need network access and are not part of the run:
 `fetch_coverage.py` rebuilds `pdb_observed.csv` from the RCSB PDB REST API, and
@@ -111,10 +119,11 @@ All files are in `analysis/`.
 | Table 1 | `coverage_all.csv` |
 | Table 2 | `blocks.csv` |
 | Table 3 | `local_agreement.csv` |
-| Table 4 | `annotation.csv`, `label_sensitivity.csv` |
-| Table 5 | `strata_ranges.csv` |
-| Table 6 | `decomposition.csv` |
-| Table 7 | `model_selection.csv` |
+| Table 4 | `matched_burial.csv`, `matched_lddt.csv` |
+| Table 5 | `annotation.csv`, `label_sensitivity.csv` |
+| Table 6 | `strata_ranges.csv` |
+| Table 7 | `decomposition.csv` |
+| Table 8 | `model_selection.csv` |
 | Table S1 | `domains.csv` |
 | Table S2 | `label_sensitivity.csv` |
 | Table S3 | `discrimination.csv` |
@@ -128,6 +137,12 @@ All files are in `analysis/`.
 | Table S11 | `fviii_domains_sites.csv` |
 | Table S12 | `review_status.csv` |
 | Table S13 | `burial_agreement.csv`, `burial_confidence.csv` |
+| Table S14 | `numbering_check.csv` |
+| Table S15 | `structure_inventory.csv` |
+| Table S16 | `phenotype_labels.csv` |
+| Table S17 | `construct_sensitivity.csv` |
+| Table S18 | `component_ranges.csv` |
+| Table S19 | `matched_burial.csv` |
 | Section 2.7, prior sensitivity | `prior_sensitivity.csv` |
 | Figure 1 | `confidence.csv`, `sites.csv`, `pdb_observed.csv`, `domains.csv` |
 | Figure 2 | `outliers.csv`, `confidence_bins.csv` |
@@ -152,6 +167,7 @@ All source records were retrieved on 20 December 2026.
 | `2R7E.pdb`, `3CDZ.pdb`, `1RFN.pdb`, `3LC3.pdb`, `1AUQ.pdb`, `1SQ0.pdb` | RCSB PDB | CC0 1.0 |
 | `pdb_observed.csv` | observed positions in 130 PDB entries, built by `fetch_coverage.py` | CC0 1.0 |
 | `P00451.var`, `P00740.var`, `P04275.var` | EMBL-EBI Proteins API variation service | see below |
+| `phenotype_sites.csv` | the indications recorded against each annotated site | see below |
 
 The Proteins API returns every variant it holds for a protein, with
 cross-references to many upstream databases that have their own terms of use. The
