@@ -77,7 +77,7 @@ print('B-domain pLDDT range', d['x'][d['lab'] == 'B'].min(), d['x'][d['lab'] == 
 for n in DATA: print(n, 'mean sd', DATA[n]['x'].mean(), DATA[n]['x'].std())
 
 # FVIII heavy-chain residues more than 10 A from 2R7E after a chain A fit, as runs of consecutive
-# residues (Supplementary Table S10). Reads outliers.csv, which extended.py writes.
+# residues (Supplementary Table S9). Reads outliers.csv, which extended.py writes.
 seg = []
 for r in csv.DictReader(open('outliers.csv')):
     if float(r['distance']) <= 10: continue
@@ -91,7 +91,7 @@ for g in seg:
 save('outlier_segments', rows)
 print('outlier segments', len(seg), 'residues', sum(len(g) for g in seg))
 
-# VWF fragment agreement by band (Supplementary Table S8). A position is covered by one to seven
+# VWF fragment agreement by band (Supplementary Table S1). A position is covered by one to seven
 # of the nine overlapping fragment models.
 conf = [r for r in csv.DictReader(open('confidence.csv')) if r['protein'] == 'VWF']
 most = max(int(r['models']) for r in conf)

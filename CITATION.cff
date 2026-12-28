@@ -15,8 +15,8 @@ authors:
   - family-names: "Mahlangu"
     given-names: "Johnny"
     affiliation: "Faculty of Health Sciences, University of the Witwatersrand, Johannesburg, South Africa"
-version: 1.2.0
-date-released: "2026-12-26"
+version: 1.2.1
+date-released: "2026-12-28"
 license: MIT
 repository-code: "https://github.com/Nube1/alphafold-confidence-clotting-proteins"
 keywords:

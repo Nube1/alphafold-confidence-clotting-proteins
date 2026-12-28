@@ -1,5 +1,18 @@
 # Changes to the analysis
 
+## Version 1.2.1, 28 December 2026
+
+Documentation and code comments only. No calculation, result table or figure changes.
+
+- The README now names the main clinical analysis correctly. Every table and figure in the main text
+  uses the rule that keeps every ClinVar missense assertion (`main`). The rule limited to inherited
+  disorders of haemostasis (`restricted`) is a sensitivity analysis. The version 1.2.0 README
+  described it as the main one.
+- The supplementary tables are renumbered in the order in which the manuscript cites them, and the
+  README lists the new numbers. Entries below keep the numbers in use at the time.
+- Table 7 now reports the paired block ranges from `component_ranges.csv`, as Figure 3 already did.
+  The README gives that file as the source of both.
+
 ## Version 1.2.0, 26 December 2026
 
 Added in response to review of the manuscript. No number in Tables 1 to 3 or in Supplementary

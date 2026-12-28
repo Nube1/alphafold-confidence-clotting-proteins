@@ -33,10 +33,11 @@ position, has no experimental coordinates, and holds 21 of the 31 benign sites.
 | Share due to where the sites lie, any PDB entry | 83% | 56% | −2% |
 | Share due to where the sites lie, folded domain or not | 84% | 70% | 6% |
 
-The clinical analysis keeps only variants whose ClinVar indications are consistent with a
-germline inherited disorder of haemostasis in that protein, together with assertions recorded
-without a disease term. Under the broader rule of the first version the FVIII difference is 43.6
-points rather than 43.5, and the compositional share is the same.
+These figures come from the main clinical analysis, which keeps every ClinVar missense
+assertion whatever its indication (`main` in the tables). A sensitivity analysis
+(`restricted`) keeps only indications consistent with a germline inherited disorder of
+haemostasis in that protein, together with assertions recorded without a disease term.
+Under it the FVIII difference is 43.5 points and the compositional share is the same.
 
 <p align="center">
   <img src="analysis/Figure_3.png" width="620"
@@ -98,7 +99,7 @@ The scripts run in this order from inside `analysis/`:
 | 4 | `model_selection.py` | Bayesian comparison of four models of the label |
 | 5 | `review_extras.py` | review status, FVIII regions, outlier segments, VWF fragments |
 | 6 | `burial.py` | burial and packing density from the models against crystal structures |
-| 7 | `phenotype.py` | indication-restricted labels, paired component ranges, numbering check |
+| 7 | `phenotype.py` | labels under four indication rules, paired component ranges, numbering check |
 | 8 | `matched.py` | matched-set comparisons, construct sensitivity, structure inventory |
 | 9 | `figures.py` | Figures 1 to 4 and Supplementary Figure S1 (PNG, 400 dpi) |
 
@@ -122,36 +123,37 @@ All files are in `analysis/`.
 | Table 4 | `matched_burial.csv`, `matched_lddt.csv` |
 | Table 5 | `annotation.csv`, `label_sensitivity.csv` |
 | Table 6 | `strata_ranges.csv` |
-| Table 7 | `decomposition.csv` |
+| Table 7 | `component_ranges.csv` |
 | Table 8 | `model_selection.csv` |
-| Table S1 | `domains.csv` |
-| Table S2 | `label_sensitivity.csv` |
-| Table S3 | `discrimination.csv` |
-| Table S4 | `local_agreement.csv` |
-| Table S5 | `strata_ranges.csv` |
-| Table S6 | `pdb_observed.csv` |
-| Table S7 | `model_weights.csv` |
-| Table S8 | `vwf_fragments.csv` |
-| Table S9 | `uncertainty_extra.csv` |
-| Table S10 | `outlier_segments.csv` |
-| Table S11 | `fviii_domains_sites.csv` |
-| Table S12 | `review_status.csv` |
-| Table S13 | `burial_agreement.csv`, `burial_confidence.csv` |
-| Table S14 | `numbering_check.csv` |
-| Table S15 | `structure_inventory.csv` |
-| Table S16 | `phenotype_labels.csv` |
-| Table S17 | `construct_sensitivity.csv` |
-| Table S18 | `component_ranges.csv` |
-| Table S19 | `matched_burial.csv` |
+| Table S1 | `vwf_fragments.csv` |
+| Table S2 | `numbering_check.csv` |
+| Table S3 | `pdb_observed.csv` |
+| Table S4 | `structure_inventory.csv` |
+| Table S5 | `phenotype_labels.csv` |
+| Table S6 | `domains.csv` |
+| Table S7 | `uncertainty_extra.csv` |
+| Table S8 | `local_agreement.csv` |
+| Table S9 | `outlier_segments.csv` |
+| Table S10 | `burial_agreement.csv`, `burial_confidence.csv` |
+| Table S11 | `construct_sensitivity.csv` |
+| Table S12 | `matched_burial.csv` |
+| Table S13 | `component_ranges.csv` |
+| Table S14 | `strata_ranges.csv` |
+| Table S15 | `discrimination.csv` |
+| Table S16 | `fviii_domains_sites.csv` |
+| Table S17 | `model_weights.csv` |
+| Table S18 | `label_sensitivity.csv` |
+| Table S19 | `review_status.csv` |
 | Section 2.7, prior sensitivity | `prior_sensitivity.csv` |
 | Figure 1 | `confidence.csv`, `sites.csv`, `pdb_observed.csv`, `domains.csv` |
 | Figure 2 | `outliers.csv`, `confidence_bins.csv` |
-| Figure 3 | `sites.csv`, `decomposition.csv` |
+| Figure 3 | `sites.csv`, `component_ranges.csv` |
 | Figure 4 | `prequential.csv` |
 | Figure S1 | `burial_agreement.csv` |
 
 `sites.csv` lists every annotated position. `outliers.csv` lists the distance of
-each FVIII heavy-chain residue from 2R7E. `summary.csv`, `strata.csv`,
+each FVIII heavy-chain residue from 2R7E. `decomposition.csv` holds the same component
+estimates as Table 7, with ranges from resampling sites independently. `summary.csv`, `strata.csv`,
 `alignments.csv` and `window_sensitivity.csv` hold intermediate values and checks
 quoted in the text.
 
